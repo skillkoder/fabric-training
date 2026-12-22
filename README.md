@@ -9,17 +9,17 @@ This repository contains a static, frontend-only training institute website. Eve
 - Requested institute, course, career, Hyderabad, roadmap, project, certification and FAQ pages.
 - Blog listing, seven category pages and 15 original starter articles with search, table of contents, sharing, related links and metadata.
 - Unique page titles, descriptions, canonicals, Open Graph metadata, breadcrumbs, structured data, `sitemap.xml`, `robots.txt` and a static 404 page.
-- Course enquiry and demo forms with browser validation, consent, a honeypot field and explicit submission status.
+- Course enquiry and demo forms with browser validation, a honeypot field and explicit submission status.
 - Optional configurable WhatsApp contact button.
 
 ## Build and preview
 
 1. Install Node.js 20 or newer. No npm packages are required.
-2. Copy `.env.example` to `.env` and set `INSTITUTE_NAME` and the real production `BASE_URL`. Optional public settings are `WHATSAPP_NUMBER` and `CONTACT_EMAIL`; `FORM_ENDPOINT` is the deployed Google Apps Script web-app URL.
+2. Copy `.env.example` to `.env` and set `INSTITUTE_NAME` and the production `BASE_URL`. The selected Pages domain is `https://fabric.skillkoder.in`. Optional public settings are `WHATSAPP_NUMBER` and `CONTACT_EMAIL`; `FORM_ENDPOINT` is the deployed Google Apps Script web-app URL.
 3. Run `npm run build`. The pre-rendered static website is written to `dist/`.
 4. Preview `dist/` with any static file server, for example `python -m http.server 4173 --directory dist`, then visit `http://localhost:4173`.
 
-Deploy the contents of `dist/` to any static host that serves nested `index.html` files and supports a custom `404.html`. Configure the hosting domain as the `BASE_URL` before building so sitemap and canonical links use the real HTTPS domain. This site can be hosted on static hosting such as Cloudflare Pages, Netlify, GitHub Pages (at a root domain), or Azure Static Web Apps. No Node process is needed in production.
+GitHub Pages deployment is defined in `.github/workflows/pages.yml`. A push to `main` builds the site and publishes the contents of `dist/`, including the existing `CNAME`, to `https://fabric.skillkoder.in`. Ensure the repository's Pages source is set to **GitHub Actions** in Settings > Pages. The workflow supplies `BASE_URL` and `FORM_ENDPOINT` at build time; it does not expose `.env` or change DNS. For other static hosts, deploy the contents of `dist/` and set `BASE_URL` to the real HTTPS domain before building.
 
 ## Enquiry and demo delivery
 
@@ -42,5 +42,5 @@ After content changes, rebuild and redeploy `dist/`. Course copy uses a common t
 
 ## Before launch
 
-Confirm the verified production subdomain and contact information before launch. The current environment example uses `https://fabric.skillkoder.com` as the primary deployment host. Subdomains for Azure, data engineering and Generative AI require separate, approved host configuration; no DNS or hosting changes are included in this project. Before launch, provide verified contact information, classroom details (if applicable), trainer biographies, batch schedules, durations, fees and consented student reviews. Verify the final curriculum and certification objectives against the latest Microsoft Learn documentation. DP-600 and DP-700 pages link to Microsoft Learn.
+The current GitHub Pages host is `https://fabric.skillkoder.in`; no DNS records were changed by this project. Other Azure, data engineering and Generative AI subdomains require separate host configuration. Before launch, provide verified contact information, classroom details (if applicable), trainer biographies, batch schedules, durations, fees and consented student reviews. Verify the final curriculum and certification objectives against the latest Microsoft Learn documentation. DP-600 and DP-700 pages link to Microsoft Learn.
 "# fabric-training" 

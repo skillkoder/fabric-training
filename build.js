@@ -7,7 +7,7 @@ import {azureGuide} from './azure-guide.js';
 
 const root=path.dirname(fileURLToPath(import.meta.url));
 try { const env=fs.readFileSync(path.join(root,'.env'),'utf8'); for(const line of env.split(/\r?\n/)){const m=line.match(/^\s*([A-Za-z_][\w]*)\s*=\s*(.*)\s*$/);if(m&&!process.env[m[1]])process.env[m[1]]=m[2].replace(/^(['"])(.*)\1$/,'$2');} } catch {}
-const brand=process.env.INSTITUTE_NAME||'SkillKoder', base=(process.env.BASE_URL||'https://fabric.skillkoder.com').replace(/\/$/,'');
+const brand=process.env.INSTITUTE_NAME||'SkillKoder', base=(process.env.BASE_URL||'https://fabric.skillkoder.in').replace(/\/$/,'');
 const allCourses=Object.entries(categories).flatMap(([category,names])=>names.map(name=>({name,category,slug:localSlugs[name],onlineSlug:onlineSlugs[name]})));
 const legacyAliases={...Object.fromEntries(Object.entries(slugs).filter(([name,oldSlug])=>localSlugs[name]!==oldSlug).map(([name,oldSlug])=>[oldSlug,localSlugs[name]])),'azure-training':'azure-training-in-hyderabad','azure-data-engineer-training':'azure-data-engineer-training-in-hyderabad','microsoft-fabric-training':'microsoft-fabric-training-in-hyderabad','data-engineering-training':'data-engineering-training-in-hyderabad'};
 const seoLandings={

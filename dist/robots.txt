@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /thanks/
-Sitemap: https://fabric.skillkoder.com/sitemap.xml
+Sitemap: https://fabric.skillkoder.in/sitemap.xml

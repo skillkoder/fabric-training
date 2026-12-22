@@ -37,9 +37,9 @@ test('Azure, Fabric and data engineering geo landing pages include unique intent
 
 test('static sitemap, robots and 404 files are generated',()=>{let s=fs.readFileSync(path.join(out,'sitemap.xml'),'utf8');assert.match(s,/<urlset/);assert.match(s,/azure-data-engineer-training/);assert.match(s,/blog\/what-is-microsoft-fabric/);assert.doesNotMatch(s,/thanks/);let r=fs.readFileSync(path.join(out,'robots.txt'),'utf8');assert.match(r,/Sitemap:/);assert.match(fs.readFileSync(path.join(out,'404.html'),'utf8'),/name="robots" content="noindex/)});
 
-test('legacy course URLs point to their updated local-intent URL',()=>{const oldPage=read('/azure-data-engineer-training/');assert.match(oldPage,/http-equiv="refresh"/);assert.match(oldPage,/azure-data-engineer-training-in-hyderabad/);const newPage=read('/azure-data-engineer-training-in-hyderabad/');assert.match(newPage,/rel="canonical" href="https:\/\/fabric\.skillkoder\.com\/azure-data-engineer-training-in-hyderabad\//)});
+test('legacy course URLs point to their updated local-intent URL',()=>{const oldPage=read('/azure-data-engineer-training/');assert.match(oldPage,/http-equiv="refresh"/);assert.match(oldPage,/azure-data-engineer-training-in-hyderabad/);const newPage=read('/azure-data-engineer-training-in-hyderabad/');assert.match(newPage,/rel="canonical" href="https:\/\/fabric\.skillkoder\.in\/azure-data-engineer-training-in-hyderabad\//)});
 
-test('each course has distinct Hyderabad and India-wide online landing pages',()=>{for(const [course,onlineSlug] of Object.entries(onlineSlugs)){const citySlug=localSlugs[course];const city=read(`/${citySlug}/`);const online=read(`/${onlineSlug}/`);assert.match(city,new RegExp(`canonical" href="https:\\/\\/fabric\\.skillkoder\\.com\\/${citySlug}\\/`));assert.match(online,new RegExp(`canonical" href="https:\\/\\/fabric\\.skillkoder\\.com\\/${onlineSlug}\\/`));assert.match(city,new RegExp(`href="/${onlineSlug}/"`));assert.match(online,new RegExp(`href="/${citySlug}/"`));assert.match(online,/online training for learners across India|Join remotely from anywhere in India/);assert.match(city,/CLASSROOM ENQUIRIES.*HYDERABAD/)}})
+test('each course has distinct Hyderabad and India-wide online landing pages',()=>{for(const [course,onlineSlug] of Object.entries(onlineSlugs)){const citySlug=localSlugs[course];const city=read(`/${citySlug}/`);const online=read(`/${onlineSlug}/`);assert.match(city,new RegExp(`canonical" href="https:\\/\\/fabric\\.skillkoder\\.in\\/${citySlug}\\/`));assert.match(online,new RegExp(`canonical" href="https:\\/\\/fabric\\.skillkoder\\.in\\/${onlineSlug}\\/`));assert.match(city,new RegExp(`href="/${onlineSlug}/"`));assert.match(online,new RegExp(`href="/${citySlug}/"`));assert.match(online,/online training for learners across India|Join remotely from anywhere in India/);assert.match(city,/CLASSROOM ENQUIRIES.*HYDERABAD/)}})
 
 test('forms use the configured public HTTPS Apps Script endpoint',()=>{let html=read('/free-demo/');assert.match(html,/<form class="lead-form" method="post" action="#"/);assert.ok(html.includes('formEndpoint":"https://script.google.com/macros/s/'));const js=fs.readFileSync(path.join(out,'assets','site.js'),'utf8');assert.match(js,/Online form delivery is not configured yet/);assert.match(js,/target\.protocol!=='https:'/);assert.match(js,/location\.assign\('\/thanks\/'\)/)});
 
@@ -60,7 +60,7 @@ test('lead forms map fields to Apps Script, avoid preflight and require a succes
     const context={
       document,
       window:{INSTITUTE_CONFIG:{formEndpoint:'https://script.google.com/macros/s/test/exec'}},
-      location:{href:'https://fabric.skillkoder.com/free-demo/',pathname:'/free-demo/',assign:value=>{redirect=value}},
+      location:{href:'https://fabric.skillkoder.in/free-demo/',pathname:'/free-demo/',assign:value=>{redirect=value}},
       URL,
       FormData:class{entries(){return Object.entries(values)[Symbol.iterator]()}},
       fetch:async(...args)=>{request=args;return{ok:true,json:async()=>body}},

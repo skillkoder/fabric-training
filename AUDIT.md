@@ -17,11 +17,11 @@
 
 ## Remaining manual configuration
 
-- Confirm that `https://fabric.skillkoder.com` is the approved production domain for the current project and provide the real public contact/form settings.
+- The selected GitHub Pages domain is `https://fabric.skillkoder.in`; its DNS currently resolves to GitHub Pages. No DNS records were changed by this project.
 - Add the real institute address and Google Maps embed only after verification.
 - Add consented trainer profiles and classroom photographs.
 - Add verified student testimonials and project screenshots only when supplied.
 - Add course duration, fees, installment options and real batch dates.
-- Configure a public HTTPS `FORM_ENDPOINT` and verify a submission end to end.
+- The public Apps Script `FORM_ENDPOINT` is configured; verify a real submission end to end after deployment.
 - Configure the verified WhatsApp international number and public contact email.
 - Run a production search console, Core Web Vitals and schema validation pass after deployment.
