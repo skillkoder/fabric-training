@@ -9,6 +9,7 @@ This repository contains a static, frontend-only training institute website. Eve
 - Requested institute, course, career, Hyderabad, roadmap, project, certification and FAQ pages.
 - Blog listing, seven category pages and 15 original starter articles with search, table of contents, sharing, related links and metadata.
 - Unique page titles, descriptions, canonicals, Open Graph metadata, breadcrumbs, structured data, `sitemap.xml`, `robots.txt` and a static 404 page.
+- Google Search Console site-verification meta tag in generated page heads.
 - Course enquiry and demo forms with browser validation, a honeypot field and explicit submission status.
 - Optional configurable WhatsApp contact button.
 
@@ -20,6 +21,8 @@ This repository contains a static, frontend-only training institute website. Eve
 4. Preview `dist/` with any static file server, for example `python -m http.server 4173 --directory dist`, then visit `http://localhost:4173`.
 
 GitHub Pages deployment is defined in `.github/workflows/pages.yml`. A push to `main` builds the site and publishes the contents of `dist/`, including the existing `CNAME`, to `https://fabric.skillkoder.in`. Ensure the repository's Pages source is set to **GitHub Actions** in Settings > Pages. The workflow supplies `BASE_URL` and `FORM_ENDPOINT` at build time; it does not expose `.env` or change DNS. For other static hosts, deploy the contents of `dist/` and set `BASE_URL` to the real HTTPS domain before building.
+
+Run `npm run deploy` from the `main` branch to build and test, commit tracked site changes and generated `dist/`, and push them to `origin/main`. The push triggers the Pages workflow. The command refuses untracked files outside `dist/`, refuses environment files, and does not create an empty deployment commit when nothing changed. Use `npm run deploy -- --dry-run` to build and test without staging, committing or pushing.
 
 ## Enquiry and demo delivery
 
