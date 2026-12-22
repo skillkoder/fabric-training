@@ -7,8 +7,8 @@
 - The selected host is `https://fabric.skillkoder.in`; the existing `CNAME` and DNS already point to GitHub Pages. No DNS changes were made.
 - The current Pages branch build serves the repository root, not the generated site: the homepage is not the intended SkillKoder output and a course route returns 404, while `/dist/` contains the generated site.
 - Added `.github/workflows/pages.yml` to build and test the site, then publish `dist/` with the custom domain and Apps Script endpoint. Commit `71e6cb7` deployed successfully.
-- Live checks returned HTTP 200 for the homepage, Azure Data Engineer page, sitemap (149 URLs) and robots file; the course page has the `.in` canonical and configured Apps Script endpoint.
-- GitHub's branch/Jekyll deployment also ran on the same push. The Actions deployment completed after it and the site is currently correct; switch Settings > Pages source to **GitHub Actions** to avoid competing publishers on future pushes.
+- The repository Pages source is now set to **GitHub Actions**. The latest run (`f34e6d6`) completed successfully without the old branch/Jekyll publisher.
+- Live checks returned HTTP 200 for the homepage, Azure Data Engineer page, sitemap (149 URLs) and robots file. The homepage and course page include the Search Console verification tag; the course page has the `.in` canonical and configured Apps Script endpoint.
 
 ## Project map
 
