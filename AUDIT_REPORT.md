@@ -6,7 +6,9 @@
 
 - The selected host is `https://fabric.skillkoder.in`; the existing `CNAME` and DNS already point to GitHub Pages. No DNS changes were made.
 - The current Pages branch build serves the repository root, not the generated site: the homepage is not the intended SkillKoder output and a course route returns 404, while `/dist/` contains the generated site.
-- A GitHub Actions workflow is being added to build and test the site, then publish `dist/` with the custom domain and Apps Script endpoint. Production deployment is not confirmed until that workflow completes and the root domain serves the generated pages.
+- Added `.github/workflows/pages.yml` to build and test the site, then publish `dist/` with the custom domain and Apps Script endpoint. Commit `71e6cb7` deployed successfully.
+- Live checks returned HTTP 200 for the homepage, Azure Data Engineer page, sitemap (149 URLs) and robots file; the course page has the `.in` canonical and configured Apps Script endpoint.
+- GitHub's branch/Jekyll deployment also ran on the same push. The Actions deployment completed after it and the site is currently correct; switch Settings > Pages source to **GitHub Actions** to avoid competing publishers on future pushes.
 
 ## Project map
 
@@ -37,7 +39,7 @@
 
 ## Findings to address before broad content edits
 
-1. **Production deployment is not authorized here.** Source configuration now uses SkillKoder and `https://fabric.skillkoder.com`, but DNS, hosting and separate subdomain deployment remain to be approved. Do not use the separate Skillcoder site’s identity or host.
+1. **Initial deployment was outside the read-only audit scope.** The user has since authorized deployment to `https://fabric.skillkoder.in`; see the deployment status above. Do not use the separate Skillcoder site’s identity or host.
 2. **Metadata is present but generally too long.** Of 149 indexable routes, **117** titles exceed 60 characters and **115** descriptions exceed 160 characters. The resulting strings include placeholders, so final lengths will change after brand setup. Use these as review flags, not hard ranking limits.
 3. **Course variants risk overlap.** 52 local and 52 online landing pages use shared templates. Local and online URLs each self-canonicalize. Keep both only where they serve distinct, useful intent and have genuinely differentiated content; otherwise assess consolidation/redirects individually. No URL changes without a redirect plan.
 4. **Legacy alias handling needs host-level review.** Fifty-six old course URLs are noindex soft pages rather than actual redirects. Verify inbound links and hosting support before implementing redirect rules.
