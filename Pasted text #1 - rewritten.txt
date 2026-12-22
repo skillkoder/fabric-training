@@ -1,0 +1,382 @@
+# Project Brief: SkillKoder Microsoft Fabric Website Improvement
+
+## Role
+
+Act as a senior website architect, UI/UX designer, frontend developer, technical SEO specialist, and GEO/AIO strategist.
+
+Use more than 15 years of experience in educational technology and technology-training websites. Apply this experience to the following project:
+
+- Microsoft Fabric training
+- Microsoft Fabric Data Engineering training
+- Frontend development
+- Technical SEO
+- Google Search Console analysis
+- Search engine optimization for AI-powered search systems
+
+## 1. Project Identity
+
+- Website: SkillKoder
+- Primary domain: https://fabric.skillkoder.in
+- Main focus: Microsoft Fabric training and Microsoft Fabric Data Engineering
+- Project type: Existing website improvement
+- Estimated page count: 149
+- Existing work: Design, frontend development, content, routes, assets, and SEO improvements
+- Development environment: GitHub Copilot
+
+This is an improvement and optimization project, not a new website development project.
+
+## 2. Protection and Scope Rules
+
+There is another website named Skillcoder. It is a separate project and must remain completely untouched.
+
+Do not:
+
+- Access or modify the separate Skillcoder website
+- Change its hosting, deployment, DNS, domain, or files
+- Modify unrelated projects or directories
+- Delete existing pages or routes
+- Replace the existing website with a new template
+- Remove existing content without first checking whether it is valuable
+- Add a database or backend
+- Add unnecessary APIs or external integrations
+
+Work only inside the project currently open in the development environment. Do not change DNS, hosting, or production deployment settings unless the user gives explicit approval.
+
+The intended production domain is https://fabric.skillkoder.in. Use this domain consistently in applicable project changes.
+
+## 3. Initial Inspection and Audit
+
+Before making changes:
+
+1. Identify the project structure and frontend framework.
+2. Inventory the existing routes and confirm the page count.
+3. Inspect reusable components, layouts, navigation, and footer.
+4. Review the existing CSS, typography, colors, spacing, and responsive behavior.
+5. Inspect existing images, diagrams, icons, and other assets.
+6. Review metadata, canonical URLs, and structured data.
+7. Identify duplicate content, broken links, weak page structures, and accessibility problems.
+8. Identify strong existing designs and preserve their useful elements.
+9. Create an internal audit report before implementation.
+
+Do not redesign every page. Improve only pages that have clear usability, design, content, SEO, or technical issues.
+
+## 4. Design and User Experience
+
+The improved website should resemble a premium enterprise Microsoft Fabric training platform.
+
+Apply the following design requirements:
+
+- Professional enterprise-level appearance
+- Modern, clean, and consistent layouts
+- Strong typography and readable content
+- Clear visual hierarchy
+- Consistent spacing and alignment
+- Responsive navigation
+- Professional hero sections
+- Clear course information
+- Useful diagrams and illustrations
+- Restrained, consistent colors
+- Reusable cards, buttons, and section styles
+- Mobile-first responsive design
+- Accessible contrast and keyboard navigation
+
+Design from a student's perspective. A visitor should quickly understand:
+
+- What Microsoft Fabric is
+- Why they should learn it
+- What the course covers
+- Which skills they will gain
+- Which practical projects they will complete
+- Who the course is designed for
+- How to contact the training team or submit an enquiry
+
+Preserve successful existing components instead of replacing the entire interface.
+
+## 5. SEO Audit for Existing Pages
+
+Audit every existing page individually. Check:
+
+- SEO title
+- Meta description
+- H1, H2, and H3 hierarchy
+- Primary keyword
+- Secondary keywords
+- Search intent
+- Content quality and depth
+- Natural keyword placement
+- Keyword cannibalization
+- Duplicate content
+- Internal links
+- Relevant external references
+- Image alt text
+- Image filenames
+- Canonical URLs
+- Breadcrumbs
+- Schema markup
+- Indexability
+- Mobile usability
+
+Do not reuse the same title, description, or generic content on multiple pages.
+
+Write unique, accurate, and compelling metadata for each page based on its actual content and search intent. Avoid keyword stuffing.
+
+## 6. Google Search Console Analysis
+
+Use Google Search Console data when authorized access is available. Otherwise, request Search Console CSV exports.
+
+Analyze:
+
+- Search queries
+- Landing pages
+- Impressions
+- Clicks
+- Click-through rate
+- Average position
+- Device
+- Country
+- Branded and non-branded queries
+- Search intent
+
+Prioritize improvements for:
+
+1. High-impression pages with low click-through rates
+2. Pages ranking approximately between positions 5 and 20
+3. Pages receiving impressions but few or no clicks
+4. Pages with declining performance
+5. Pages competing for overlapping keywords
+
+Use the results to improve titles and descriptions. Do not invent rankings, search volumes, competitor performance, or other unavailable metrics. Do not guarantee first-page rankings.
+
+## 7. Microsoft Fabric Content Optimization
+
+Create content that is useful to beginners, working professionals, and aspiring data engineers.
+
+Where relevant, explain:
+
+- Microsoft Fabric overview
+- Fabric architecture
+- OneLake
+- Lakehouse
+- Data Warehouse
+- Data Factory
+- Data Engineering
+- Dataflows Gen2
+- Notebooks
+- Apache Spark
+- Delta Lake
+- Real-Time Intelligence
+- Eventstreams
+- Power BI integration
+- Direct Lake
+- Semantic models
+- Security and governance
+- End-to-end projects
+
+Explain technical topics in plain language and support them with practical examples.
+
+Course pages should include suitable sections such as:
+
+- Course overview
+- Intended audience
+- Prerequisites
+- Learning outcomes
+- Detailed curriculum
+- Module topics
+- Hands-on exercises
+- Real-world projects
+- Tools and technologies
+- Career relevance
+- Frequently asked questions
+- Clear enquiry or registration calls to action
+
+Only mention duration, fees, placement claims, certifications, or instructor details when those facts already exist on the website or are supplied by the user.
+
+## 8. GEO and AIO Optimization
+
+Optimize content for people and AI-assisted search systems, including:
+
+- Google AI Overviews
+- Google AI Mode
+- ChatGPT
+- Gemini
+- Perplexity
+- Microsoft Copilot
+
+Use:
+
+- Clear definitions
+- Direct answers
+- Descriptive headings
+- Step-by-step explanations
+- Practical examples
+- Comparison tables
+- Well-structured FAQs
+- Trustworthy references
+- Accurate technical information
+- Relevant structured data
+
+Do not make unsupported claims or imply that AI search engines will cite the website.
+
+## 9. Visual Content
+
+Add visual content only where it improves understanding. Relevant examples include:
+
+- Microsoft Fabric architecture diagrams
+- Data engineering workflow diagrams
+- OneLake architecture illustrations
+- Lakehouse versus Warehouse comparisons
+- Data pipeline flowcharts
+- Learning roadmaps
+- Course module tables
+- Real-world project workflows
+
+Every visual should support the page's subject matter.
+
+Optimize images by:
+
+- Selecting appropriate dimensions
+- Using modern formats where supported
+- Compressing files
+- Using descriptive filenames
+- Writing meaningful alt text
+- Using lazy loading where appropriate
+
+Do not add decorative images that provide no value and slow down the website.
+
+## 10. Frequently Asked Questions
+
+Add relevant FAQs to appropriate pages. Answers should be visible and expanded by default; do not hide all answers inside collapsed accordions.
+
+Use FAQ structured data only when it complies with Google's current guidelines and accurately represents visible page content. Do not assume that FAQ schema guarantees rich results.
+
+## 11. Technical SEO and Performance
+
+Check:
+
+- Sitemap.xml
+- Robots.txt
+- Canonical URLs
+- HTTPS
+- Redirects
+- Broken links
+- Duplicate URLs
+- Indexability
+- Mobile responsiveness
+- Semantic HTML
+- Accessibility
+- Breadcrumb navigation
+- Structured data validity
+- Core Web Vitals
+
+Use the following as goals rather than promised results:
+
+- LCP: 2.5 seconds or less
+- INP: 200 milliseconds or less
+- CLS: 0.1 or less
+
+Measure performance before and after changes.
+
+Avoid unnecessary JavaScript, oversized images, duplicate CSS, and other performance bottlenecks.
+
+## 12. Domain and URL Rules
+
+Use https://fabric.skillkoder.in as the intended production domain and maintain consistent canonical URLs where appropriate.
+
+Before changing an existing URL:
+
+- Inspect the current URL structure
+- Assess indexing implications
+- Confirm that internal links can be updated
+- Avoid unnecessary redirects or broken links
+
+Do not:
+
+- Change existing URLs unnecessarily
+- Change DNS records
+- Modify unrelated domains or subdomains
+- Deploy to production without approval
+
+## 13. Implementation Workflow
+
+Work in controlled phases.
+
+### Phase 1: Audit
+
+- Inspect the project
+- Inventory all pages
+- Review design and SEO
+- Identify and prioritize problems
+- Create an improvement plan
+
+### Phase 2: Design Improvements
+
+- Improve shared components
+- Improve page layouts
+- Fix responsive issues
+- Maintain consistent design
+
+### Phase 3: SEO Improvements
+
+- Optimize metadata
+- Improve headings and content
+- Improve internal linking
+- Fix technical SEO issues
+
+### Phase 4: Content and Visual Improvements
+
+- Improve Microsoft Fabric explanations
+- Add useful diagrams and tables
+- Improve course information
+- Add relevant FAQs
+
+### Phase 5: Testing
+
+- Test every route
+- Test desktop, tablet, and mobile layouts
+- Check images and links
+- Verify metadata and canonical URLs
+- Run available build, lint, and test commands
+- Check for broken pages or console errors
+
+### Phase 6: Reporting
+
+Provide a final report covering:
+
+- Pages audited
+- Pages modified
+- SEO issues fixed
+- Design improvements
+- Technical issues fixed
+- Performance measurements
+- Remaining issues
+- Recommendations for future improvements
+
+## 14. GitHub Copilot Working Instructions
+
+- Inspect the project before making changes.
+- Create a plan before implementation.
+- Make changes in small, reviewable batches.
+- Preserve existing code conventions.
+- Reuse components where appropriate.
+- Avoid unnecessary dependencies.
+- Do not overwrite working code without a clear justification.
+- Create Git checkpoints where possible.
+- Explain important changes.
+- Run tests after modifications.
+- Ask for approval before making decisions that could affect existing URLs, architecture, or deployment.
+
+## Final Objective
+
+Transform the existing approximately 149-page Microsoft Fabric website into a premium, professional, fast, and student-friendly training platform.
+
+The final website should:
+
+- Be visually attractive
+- Present technically accurate information
+- Be easy to navigate
+- Be accessible on mobile and desktop
+- Perform well in search engines
+- Be understandable to users and AI-powered search systems
+- Improve the existing project without rebuilding it
+- Preserve the separate Skillcoder website
+- Operate only within the currently opened project

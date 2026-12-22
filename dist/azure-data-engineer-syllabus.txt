@@ -1,0 +1,27 @@
+SkillKoder - Azure Data Engineer Training in Hyderabad
+Azure Data Engineering syllabus
+
+1. SQL for Data Engineering
+2. Python for Data Engineering
+3. Azure Fundamentals
+4. Azure Data Lake Storage Gen2
+5. Azure Data Factory
+6. Azure Synapse Analytics
+7. Azure Databricks
+8. PySpark
+9. Spark SQL
+10. Azure SQL Database
+11. Azure Event Hubs
+12. ETL and ELT
+13. Data Warehousing
+14. Data Lakehouse Architecture
+15. Security and Governance
+16. Monitoring and Optimization
+
+Microsoft Fabric specialization:
+Fabric Fundamentals, Workspace, OneLake, Lakehouse, Delta Tables,
+Fabric Data Factory, Data Pipelines, Dataflows Gen2, Notebooks,
+PySpark, Fabric Warehouse, Direct Lake, Real-Time Intelligence,
+Eventstream, Governance and DP-700 preparation.
+
+Fees, duration and upcoming batch availability must be confirmed directly with Skillkoder.
