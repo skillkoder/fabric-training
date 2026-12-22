@@ -36,7 +36,7 @@ if(unexpectedUntracked.length){
 }
 
 git(['fetch','origin','main','--quiet']);
-const [ahead,behind]=git(['rev-list','--left-right','--count','HEAD...origin/main'],true)
+const [,behind]=git(['rev-list','--left-right','--count','HEAD...origin/main'],true)
   .split(/\s+/).map(Number);
 if(behind>0)throw new Error('Local main is behind origin/main. Pull the latest changes before deploying.');
 
@@ -64,9 +64,13 @@ if(stagedFiles.length){
     '-m','Deploy website via npm run deploy',
     '-m','Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>'
   ]);
-}else if(ahead===0){
-  console.log('No site changes to deploy.');
-  process.exit(0);
+}else{
+  git([
+    'commit',
+    '--allow-empty',
+    '-m','Deploy website via npm run deploy',
+    '-m','Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>'
+  ]);
 }
 
 git(['push','origin','main']);

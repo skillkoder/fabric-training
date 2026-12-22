@@ -22,7 +22,7 @@ This repository contains a static, frontend-only training institute website. Eve
 
 GitHub Pages deployment is defined in `.github/workflows/pages.yml`. A push to `main` builds the site and publishes the contents of `dist/`, including the existing `CNAME`, to `https://fabric.skillkoder.in`. Ensure the repository's Pages source is set to **GitHub Actions** in Settings > Pages. The workflow supplies `BASE_URL` and `FORM_ENDPOINT` at build time; it does not expose `.env` or change DNS. For other static hosts, deploy the contents of `dist/` and set `BASE_URL` to the real HTTPS domain before building.
 
-Run `npm run deploy` from the `main` branch to build and test, commit tracked site changes and generated `dist/`, and push them to `origin/main`. The push triggers the Pages workflow. The command refuses untracked files outside `dist/`, refuses environment files, and does not create an empty deployment commit when nothing changed. Use `npm run deploy -- --dry-run` to build and test without staging, committing or pushing.
+Run `npm run deploy` from the `main` branch to build and test, commit tracked site changes and generated `dist/`, and push them to `origin/main`. The push triggers the Pages workflow; if there are no file changes, the command creates an empty commit so the workflow still runs. It refuses untracked files outside `dist/` and refuses environment files. Use `npm run deploy -- --dry-run` to build and test without staging, committing or pushing.
 
 ## Enquiry and demo delivery
 
