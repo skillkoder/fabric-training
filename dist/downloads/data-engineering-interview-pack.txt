@@ -1,0 +1,55 @@
+SkillKoder - Data Engineering Interview Prep Pack (SQL, PySpark, ADF, Databricks, Fabric)
+Website: https://fabric.skillkoder.in | Phone/WhatsApp: +91 9951599922 | Email: support@skillkoder.in
+
+SECTION A: SQL & DATA MODELING
+1. Difference between ROW_NUMBER(), RANK(), and DENSE_RANK()? When would you use each for deduplication?
+2. How do you find customers with purchases in 3 consecutive months using window functions?
+3. Explain fact vs dimension tables, grain, and Slowly Changing Dimensions (Type 1 vs Type 2).
+4. Why can COUNT(col) differ from COUNT(*) when NULL values are present?
+5. Explain DELETE vs TRUNCATE vs DROP and how indexing impacts analytical vs OLTP queries.
+6. How do you write an idempotent upsert (MERGE) query for daily incremental loads?
+7. Compare CTEs, subqueries, and temp tables in terms of readability and performance.
+
+SECTION B: PYTHON, APACHE SPARK & PYSPARK
+8. Explain lazy evaluation in Spark: transformations vs actions with examples.
+9. What causes a shuffle in Spark and how do wide vs narrow transformations differ?
+10. How do you handle data skew during a large join? (Salting, broadcast join, AQE.)
+11. Compare repartition() vs coalesce() and when to use each before writing Parquet.
+12. Why should you prefer built-in Spark SQL functions over Python UDFs?
+13. Explain the small-files problem and how to prevent or fix it in a data lake.
+14. How do you handle malformed JSON/CSV rows cleanly using an explicit schema?
+15. What happens inside Spark driver vs executors when you call .collect() on a large DataFrame?
+
+SECTION C: AZURE DATA FACTORY & DATA LAKE STORAGE
+16. Explain linked services, datasets, pipelines, activities, and integration runtimes.
+17. Design a metadata-driven pipeline to ingest 50 SQL tables without duplicating activities.
+18. How do you implement watermark-based incremental loading and safely replay a failed day?
+19. How does Managed Identity + Key Vault keep secrets out of ADF pipelines?
+20. Compare Azure Data Lake Storage Gen2 hierarchical namespace vs flat Blob Storage.
+21. When should you use Self-Hosted Integration Runtime (SHIR)?
+22. How do you monitor failures, send alerts, and handle retries/timeouts in ADF?
+
+SECTION D: DATABRICKS, DELTA LAKE & LAKEHOUSE ARCHITECTURE
+23. What problems does Delta Lake solve compared to raw Parquet files?
+24. Explain Bronze, Silver, and Gold layers in the Medallion Architecture.
+25. What is Time Travel and how do OPTIMIZE / VACUUM affect storage and queries?
+26. How do you handle schema enforcement vs schema evolution on incoming streams?
+27. Compare batch vs streaming ingestion, event time vs processing time, and watermarks.
+
+SECTION E: MICROSOFT FABRIC & DP-700
+28. What is OneLake and how do OneLake shortcuts avoid unnecessary data copies?
+29. When would you choose a Fabric Lakehouse vs a Fabric Data Warehouse?
+30. Compare Azure Data Factory with Microsoft Fabric Data Factory.
+31. How do Lakehouse files, managed Delta tables, and SQL analytics endpoints relate?
+32. Explain Direct Lake mode vs Import vs DirectQuery in analytics serving.
+33. How do workspace roles, OneLake permissions, and Git integration support governance?
+
+SECTION F: PRODUCTION, CI/CD & INCIDENT SCENARIOS
+34. A daily pipeline ran twice by mistake — how do you prevent duplicate output rows?
+35. Source schema suddenly added 2 columns and renamed 1 — how should your pipeline respond?
+36. How do you promote ADF/Databricks/Fabric changes safely from Dev to Prod?
+37. What data quality checks belong between Bronze, Silver, and Gold layers?
+38. Walk through one end-to-end project: sources, ingestion, transform, orchestration, monitoring, cost.
+
+Practice these live with a mentor in our free weekend workshop:
+https://fabric.skillkoder.in/free-workshop/ | WhatsApp: https://wa.me/919951599922

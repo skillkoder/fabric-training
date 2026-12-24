@@ -141,7 +141,7 @@ test('all sitemap pages have unique metadata, one H1, and target base URL', () =
     return new URL(loc).pathname;
   });
   assert.ok(routes.length > 0);
-  assert.equal(routes.length, 110, `Expected 110 sitemap routes, got ${routes.length}`);
+  assert.equal(routes.length, 112, `Expected 112 sitemap routes, got ${routes.length}`);
   const titles = new Set(), descriptions = new Set();
   for (const route of routes) {
     const html = read(route);
@@ -249,6 +249,46 @@ test('verified contact details, WhatsApp button and address are rendered', () =>
   }
   const contact = read('/contact/');
   assert.ok(contact.includes('contact-details-grid'), '/contact/ missing direct contact cards');
+});
+
+test('free workshop page, resource kits and gated downloads work properly', async () => {
+  const workshop = read('/free-workshop/');
+  assert.match(workshop, /Free Weekend Data Engineering/);
+  assert.match(workshop, /wa\.me\/919951599922/);
+  const resources = read('/free-resources/');
+  assert.match(resources, /DP-700 Exam Prep Checklist/);
+  assert.match(resources, /Data Engineering Interview Prep Pack/);
+  assert.match(resources, /resource-dialog/);
+  assert.ok(fs.readFileSync(path.join(out, 'downloads', 'dp-700-study-checklist.txt'), 'utf8').includes('DOMAIN 1'));
+  assert.ok(fs.readFileSync(path.join(out, 'downloads', 'data-engineering-interview-pack.txt'), 'utf8').includes('SECTION A'));
+  const js = fs.readFileSync(path.join(out, 'assets', 'site.js'), 'utf8');
+  const values = { kind: 'resource', website: '', fullName: 'Lead User', email: 'lead@example.test', mobile: '+91 98765 43210', course: 'DP-700 Certification Preparation' };
+  let submitHandler, request, redirect, clicked = false;
+  const ready = { hidden: true, innerHTML: '' };
+  const feedback = { textContent: '' };
+  const button = { disabled: false, textContent: 'Unlock & Download →', innerHTML: '' };
+  const form = {
+    addEventListener: (t, h) => { if (t === 'submit') submitHandler = h; },
+    getAttribute: k => ({ 'data-download-url': '/downloads/dp-700-study-checklist.txt', 'data-download-label': 'DP-700 Exam Prep Checklist', 'data-download-file': 'dp-700-study-checklist.txt' }[k] || ''),
+    querySelector: s => s === '.resource-download-ready' ? ready : s === '.form-feedback' ? feedback : s === 'button[type="submit"]' ? button : s === 'input[name="kind"]' ? { value: 'resource' } : null,
+    reportValidity: () => true
+  };
+  const context = {
+    document: { querySelector: () => null, querySelectorAll: s => s === '.lead-form' ? [form] : [], addEventListener: () => {}, createElement: () => ({ click: () => { clicked = true; }, remove: () => {} }), body: { appendChild: () => {} } },
+    window: { INSTITUTE_CONFIG: { formEndpoint: 'https://script.google.com/macros/s/test/exec' } },
+    location: { href: `${baseUrl}/free-resources/`, pathname: '/free-resources/', assign: v => { redirect = v; } },
+    URL,
+    FormData: class { entries() { return Object.entries(values)[Symbol.iterator](); } },
+    fetch: async (...args) => { request = args; return { ok: true, json: async () => ({ status: 'success' }) }; },
+    alert: () => {}
+  };
+  vm.runInNewContext(js, context);
+  await submitHandler({ preventDefault: () => {} });
+  assert.equal(JSON.parse(request[1].body).source, 'Resource download: DP-700 Exam Prep Checklist');
+  assert.equal(redirect, undefined, 'Gated download should unlock inline instead of redirecting');
+  assert.equal(ready.hidden, false);
+  assert.ok(ready.innerHTML.includes('/downloads/dp-700-study-checklist.txt'));
+  assert.equal(clicked, true);
 });
 
 test('all 4 Data Engineering categories and 14 articles appear in the site', () => {

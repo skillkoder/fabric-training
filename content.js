@@ -89,6 +89,8 @@ export const pageLinks = [
   ['All courses', 'all-courses'],
   ['Contact', 'contact'],
   ['Free demo', 'free-demo'],
+  ['Free workshop', 'free-workshop'],
+  ['Free resources', 'free-resources'],
   ['Student reviews', 'student-reviews'],
   ['Projects', 'projects'],
   ['Trainers', 'trainers'],

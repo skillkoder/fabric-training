@@ -1,0 +1,35 @@
+SkillKoder - Microsoft Fabric DP-700 Exam Prep Checklist
+Website: https://fabric.skillkoder.in | Phone/WhatsApp: +91 9951599922 | Email: support@skillkoder.in
+Always verify the latest exam domains on Microsoft Learn before booking.
+
+DOMAIN 1: Implement and Manage an Analytics Solution
+[ ] Understand Fabric workspaces, roles, permissions and capacity concepts
+[ ] Configure OneLake security, sensitivity labels and workspace access
+[ ] Implement Git integration, deployment pipelines and lifecycle management
+[ ] Design workspace layouts for dev, test and production
+[ ] Configure Endorsement, lineage and data governance checks
+
+DOMAIN 2: Ingest and Transform Data
+[ ] Design data ingestion using Fabric Data Factory pipelines & copy activity
+[ ] Use OneLake shortcuts vs copying data (tradeoffs for cost & freshness)
+[ ] Build transformations with Dataflows Gen2, Notebooks (PySpark) and T-SQL
+[ ] Implement medallion architecture (Bronze -> Silver -> Gold) in Lakehouse
+[ ] Handle schema evolution, incremental loads, watermarks and deduplication
+[ ] Work with Delta tables, ACID merges, partitions and small-file maintenance
+[ ] Configure Eventstream and KQL queries for Real-Time Intelligence scenarios
+
+DOMAIN 3: Monitor and Optimize an Analytics Solution
+[ ] Monitor pipeline runs, Spark applications and warehouse queries
+[ ] Diagnose failures, configure retries, alerts and safe replay procedures
+[ ] Optimize Spark jobs (avoid skew, excessive shuffles, Python UDF bottlenecks)
+[ ] Optimize Delta tables (V-Order, compaction, vacuum, partition strategy)
+[ ] Review capacity utilization and query performance bottlenecks
+
+RECOMMENDED PRACTICE PROJECTS
+1. Batch ingestion: CSV/API -> Fabric pipeline -> Bronze/Silver/Gold Delta tables
+2. Incremental load: Watermark-driven merge with idempotent reruns
+3. Real-time flow: Eventstream -> KQL/Eventhouse -> Lakehouse summary
+
+Need live guided training or DP-700 mentorship?
+Book a free demo: https://fabric.skillkoder.in/free-demo/
+WhatsApp: https://wa.me/919951599922

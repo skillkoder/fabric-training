@@ -321,3 +321,23 @@ body {
 .contact-details-grid h3 a:hover{color:var(--purple)}
 .contact-details-grid p{color:var(--muted);font-size:14px;line-height:1.6;margin:0 0 12px}
 @media(max-width:792px){.contact-details-grid{grid-template-columns:1fr}.wa{bottom:74px;right:14px;padding:11px 15px;font-size:13px}}
+
+/* Announcement link, Lead Magnets & Free Workshop Strip */
+.announce-link{color:#8ce8da;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.announce-link:hover{color:#fff}
+.lead-magnet-home{padding-top:0}
+.lead-strip-band{background:linear-gradient(120deg,#151c39 0%,#283070 62%,#3c449d 100%);color:#fff;border-radius:16px;padding:34px 36px;display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px;align-items:center;box-shadow:0 18px 40px rgba(17,26,55,.16);margin-top:26px}
+.lead-strip-band .eyebrow{color:#8ce8da}
+.lead-strip-band h2{margin:8px 0 10px;font-size:clamp(22px,2.8vw,30px);letter-spacing:-.03em;color:#fff}
+.lead-strip-band p{margin:0;color:#d6dcf3;font-size:15px;line-height:1.65;max-width:640px}
+.lead-strip-band .actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.resource-kit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.resource-kit-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:10px;box-shadow:0 8px 24px rgba(17,26,55,.05)}
+.resource-kit-card h3{margin:0;font-size:20px;letter-spacing:-.025em}
+.resource-kit-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.65;flex:1}
+.resource-kit-meta{font-size:12px;font-weight:700;color:var(--purple);padding-top:4px}
+.resource-kit-actions{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:8px}
+.resource-kit-actions .button{width:100%}
+.resource-download-ready{background:#eafaf1;border:1px solid #86e2b1;color:#115e38;padding:12px 14px;border-radius:8px;font-size:14px}
+.resource-download-ready a{color:#0b4b2b;font-weight:700;text-decoration:underline;margin-left:4px}
+@media(max-width:980px){.resource-kit-grid{grid-template-columns:1fr}.lead-strip-band{grid-template-columns:1fr;padding:26px 22px}.lead-strip-band .actions{justify-content:flex-start}}
