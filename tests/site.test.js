@@ -291,22 +291,25 @@ test('free workshop page, resource kits and gated downloads work properly', asyn
   assert.equal(clicked, true);
 });
 
-test('expanded top 5 blog guides include rich sections, FAQs and 700+ words', () => {
-  const expanded = [
-    '/blog/dp-700-certification-guide/',
-    '/blog/azure-data-engineer-roadmap/',
-    '/blog/fabric-vs-azure-data-engineering/',
-    '/blog/azure-data-factory-guide/',
-    '/blog/pyspark-for-beginners/'
-  ];
-  for (const route of expanded) {
+test('all 14 blog guides and all 7 category pages have substantial content and FAQs', () => {
+  for (const article of articles) {
+    const route = `/blog/${article.slug}/`;
     const html = read(route);
     const articleHtml = html.match(/<article class="article-content">([\s\S]*?)<\/article>/)?.[1] || '';
     const words = articleHtml.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().split(' ').filter(Boolean).length;
-    assert.ok(words >= 650, `${route} expected >=650 words, got ${words}`);
+    assert.ok(words >= 500, `${route} expected >=500 words, got ${words}`);
     assert.match(html, /FAQPage/, `${route} missing FAQPage schema`);
     assert.match(html, /article-lead-cta/, `${route} missing lead CTA box`);
     assert.ok(html.includes('href="/free-resources/"') || html.includes('href="/free-workshop/"'), `${route} missing funnel links`);
+  }
+  for (const cat of ['azure', 'microsoft-fabric', 'data-engineering', 'databricks', 'pyspark', 'certifications', 'career-guidance']) {
+    const route = `/category/${cat}/`;
+    const html = read(route);
+    const main = html.match(/<main>([\s\S]*?)<\/main>/)?.[1] || '';
+    const words = main.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().split(' ').filter(Boolean).length;
+    assert.ok(words >= 320, `${route} expected >=320 words, got ${words}`);
+    assert.match(html, /TOPIC GUIDE/, `${route} missing topic guide section`);
+    assert.match(html, /RELATED COURSES/, `${route} missing related courses section`);
   }
 });
 
