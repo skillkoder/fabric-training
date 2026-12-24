@@ -90,31 +90,16 @@ const azureFundamentals=make([
 
 export function getSyllabus(course){
   const name=course.name;
-  if(name==='Azure Fundamentals AZ-900')return azureFundamentals;
   if(name==='Azure Data Factory')return azureDataFactory;
   if(name==='Azure Data Engineering')return azureDataEngineering;
   if(name==='Azure Databricks')return spark.map((m,i)=>({...m,title:i===7?'Capstone: Azure Databricks lakehouse workflow':m.title.replaceAll('Spark',name)}));
   if(name==='Azure Data Lake Storage')return azureDataEngineering;
-  if(name==='Azure Synapse Analytics')return analytics;
-  if(name==='Azure AI Services'||name==='Azure OpenAI'||name==='Generative AI'||name==='Enterprise RAG Applications'||name==='AI-Powered Data Engineering')return ai;
-  if(name==='DP-600 Certification Preparation'||name==='Fabric Analytics'||name==='Power BI in Microsoft Fabric'||name==='Fabric Data Science'||name==='Semantic Models'||name==='Power BI'||name==='DAX'||name==='Data Visualization')return analytics;
+  if(name==='Azure Synapse Analytics')return azureDataEngineering;
   if(name==='Data Pipelines')return azureDataFactory;
   if(name==='ETL and ELT'||name==='Medallion Architecture'||name==='Lakehouse Architecture')return engineering;
-  if(name==='Azure Administrator AZ-104')return make([
-    ['Cloud administration and resource organization','Learn how Azure subscriptions, resource groups and management scopes organize an environment. Set up a repeatable approach for naming, tags and policy review.','Subscription and resource group hierarchy','Regions and availability concepts','Azure portal, CLI and PowerShell overview','Tags and resource organization','Role of Azure Resource Manager','Build a resource inventory and grouping plan for a small environment.','You can explain where a resource belongs and how administrators keep resources discoverable.'],
-    ['Identity, authentication and access','Manage identities and permissions using least privilege. Understand the distinction between identity objects, role assignments and authentication controls.','Microsoft Entra ID concepts','Users, groups and managed identities','Azure RBAC roles and scopes','MFA and conditional access concepts','Access review practices','Map a set of job responsibilities to scoped role assignments and identify permissions that are too broad.','You can design an access plan that is understandable and reviewable.'],
-    ['Compute, virtual machines and scale','Plan compute based on workload, availability and operations. Practice deployment choices, sizing signals and recovery considerations.','VM images, sizes and disks','Availability sets and zones concepts','Scaling patterns','Extensions and configuration','Backup and restore awareness','Create a VM deployment checklist that includes access, networking, monitoring and recovery.','You can evaluate a basic compute requirement and explain operational follow-up.'],
-    ['Storage, backup and recovery','Select storage based on data type and access needs. Review redundancy, lifecycle, backup and restore concepts as part of a service plan.','Blob, file and disk storage','Storage account organization','Redundancy and access tiers','Lifecycle policies','Backup and restore planning','Match example data types to storage options and document a recovery objective for each.','You can explain storage choices and how recovery expectations influence them.'],
-    ['Networking and connectivity','Build a clear network layout and control traffic between resources. Understand where name resolution, routing, filtering and hybrid connectivity fit.','VNets, subnets and address planning','Network security groups','Peering and routing concepts','Load balancing and application gateway roles','VPN and hybrid connection patterns','Sketch a segmented network and trace a request from an internet client to an application subnet.','You can reason about traffic flow and identify likely connectivity controls.'],
-    ['Governance, security and compliance','Apply governance controls consistently across resources. Protect secrets and identify configuration drift before it becomes an operational issue.','Azure Policy and initiatives concepts','Defender for Cloud overview','Key Vault purpose','Resource locks and compliance reporting','Cost and tagging governance','Define policy checks for allowed regions, required tags and secret storage in a sample subscription.','You can describe how controls are applied and reviewed over time.'],
-    ['Monitoring, troubleshooting and operations','Use metrics, logs and alerts to diagnose service health. Build a triage habit that checks scope, recent changes, dependencies and evidence.','Azure Monitor concepts','Metrics, logs and alerts','Log Analytics and KQL introduction','Activity logs and diagnostics','Incident notes and escalation','Investigate a simulated availability alert and write down a verification and escalation sequence.','You can follow a structured troubleshooting path instead of changing settings blindly.'],
-    ['Capstone: secure and observable Azure environment','Combine resource organization, identity, compute, storage, networking, governance and monitoring into a deployment plan for a small cloud service.','Resource and access design','Network and storage layout','Policy and secret handling','Monitoring and alert plan','Backup and operational handover','Present the design and walk through access, connectivity, alert response and recovery decisions.','You can explain an Azure administration solution from provisioning through daily operations.']
-  ]);
-  if(course.category==='Microsoft Azure')return engineering;
-  if(course.category==='Microsoft Fabric')return fabric;
+  if(course.category==='Azure Data Engineering')return engineering;
+  if(course.category==='Microsoft Fabric Data Engineering')return fabric;
   if(course.category==='Big Data Engineering')return spark;
-  if(course.category==='Analytics and Business Intelligence')return analytics;
-  if(course.category==='AI and Modern Data Engineering')return ai;
   if(name==='SQL'||name==='Advanced SQL')return engineering;
   return engineering;
 }

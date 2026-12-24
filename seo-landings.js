@@ -19,16 +19,6 @@ const pages={
     description:'Study Azure Databricks in Hyderabad or online with Spark, PySpark, Delta Lake, notebooks, jobs, lakehouse architecture and hands-on data engineering projects.',
     answer:'Azure Databricks training covers distributed data processing and lakehouse workflows, from notebook transformations to scheduled jobs and monitoring.'
   },
-  'Azure Administrator AZ-104':{
-    title:'Azure Administrator Training in Hyderabad | AZ-104 Course',
-    description:'Prepare for Azure Administrator AZ-104 with training in Hyderabad or live online. Cover identity, governance, compute, storage, networking, monitoring and Microsoft Learn exam objectives.',
-    answer:'Azure Administrator AZ-104 training focuses on managing cloud resources, identities, networks, storage and monitoring through practical administration scenarios.'
-  },
-  'Azure DevOps':{
-    title:'Azure DevOps Training in Hyderabad | CI/CD Course Online',
-    description:'Learn Azure DevOps in Hyderabad or online: Git repositories, boards, YAML pipelines, build and release practices, Azure deployment and CI/CD project work.',
-    answer:'Azure DevOps training connects source control and work tracking with repeatable build, test and deployment pipelines.'
-  },
   'Microsoft Fabric Data Engineering':{
     title:'Microsoft Fabric Data Engineering Training in Hyderabad',
     description:'Learn Microsoft Fabric data engineering in Hyderabad or live online with OneLake, lakehouses, pipelines, notebooks, PySpark, SQL, governance and DP-700 preparation.',
@@ -48,11 +38,6 @@ const pages={
     title:'Microsoft Fabric Data Warehouse Training | Hyderabad & Online',
     description:'Study Microsoft Fabric Data Warehouse in Hyderabad or online: T-SQL, dimensional modeling, ingestion, security, performance and analytics-ready data design.',
     answer:'Fabric data warehouse training develops SQL-centric modeling and analytics skills within Microsoft Fabric.'
-  },
-  'DP-600 Certification Preparation':{
-    title:'DP-600 Training in Hyderabad | Fabric Analytics Engineer',
-    description:'Prepare for DP-600 in Hyderabad or online with Microsoft Fabric analytics engineering, data preparation, semantic models, security and current Microsoft Learn objectives.',
-    answer:'DP-600 preparation connects Fabric data preparation and analytics asset management with semantic model design and the exam study guide.'
   },
   'DP-700 Certification Preparation':{
     title:'DP-700 Training in Hyderabad | Fabric Data Engineer',
@@ -78,37 +63,20 @@ const pages={
     title:'Python for Data Engineering Training in Hyderabad',
     description:'Learn Python for data engineering in Hyderabad or online: data structures, files, APIs, SQL, reusable scripts, testing and pipeline automation.',
     answer:'Python for data engineering training focuses on writing maintainable code to move, validate and prepare data.'
-  },
-  'Power BI':{
-    title:'Power BI Training in Hyderabad | Online Power BI Course',
-    description:'Learn Power BI in Hyderabad or online: Power Query, data modeling, DAX, semantic models, dashboards and practical business reporting.',
-    answer:'Power BI training combines data preparation, semantic modeling and report design to create useful analytics experiences.'
   }
 };
 
 const infoPages={
-  'azure-training-in-hyderabad':{
-    title:'Microsoft Azure Training in Hyderabad | Online Azure Courses',
-    description:'Compare Microsoft Azure courses in Hyderabad or online across India, including AZ-900, AZ-104, Azure Data Engineer, Data Factory, Databricks and Azure DevOps.',
-    answer:'Microsoft Azure training helps learners build cloud skills through role-focused courses in fundamentals, administration, data engineering, integration and DevOps.',
-    deliveryCopy:'This page is for learners looking for Azure classroom training in Hyderabad. The institute must confirm whether a classroom batch is available and provide its current venue, dates and fees before you plan an onsite visit.'
-  },
-  'azure-training-online':{
-    title:'Microsoft Azure Online Training in India | Live Courses',
-    description:'Learn Microsoft Azure online from anywhere in India. Compare instructor-led AZ-900, AZ-104, Azure Data Engineering, Data Factory, Databricks and DevOps courses.',
-    answer:'Microsoft Azure online training gives learners across India a remote way to study cloud fundamentals, administration, data engineering and DevOps.',
-    deliveryCopy:'This page is for learners who want instructor-led Azure classes online from anywhere in India. Ask the institute to confirm live session times, software or cloud lab access, prerequisites and the current batch schedule.'
-  },
   'microsoft-fabric-training-in-hyderabad':{
     title:'Microsoft Fabric Training in Hyderabad | Live Online Courses',
-    description:'Learn Microsoft Fabric in Hyderabad or live online across India. Explore data engineering, Data Factory, lakehouse, warehouse, DP-600 and DP-700 courses.',
-    answer:'Microsoft Fabric training introduces the platform and builds practical skills across data engineering, orchestration, lakehouses, warehouses and analytics.',
+    description:'Learn Microsoft Fabric Data Engineering in Hyderabad or live online across India. Explore pipelines, Data Factory, lakehouse, warehouse, OneLake and DP-700 courses.',
+    answer:'Microsoft Fabric training introduces the platform and builds practical data engineering skills across orchestration, lakehouses, warehouses and OneLake.',
     deliveryCopy:'This page is for learners seeking Microsoft Fabric classroom training in Hyderabad. Confirm classroom availability, venue, dates and fees with the institute before planning an onsite visit.'
   },
   'microsoft-fabric-training-online':{
     title:'Microsoft Fabric Online Training in India | Live Courses',
-    description:'Study Microsoft Fabric online from anywhere in India. Explore data engineering, Data Factory, OneLake, lakehouse, warehouse, Power BI, DP-600 and DP-700 learning paths.',
-    answer:'Microsoft Fabric online training brings platform concepts and practical analytics workflows to remote learners across India.',
+    description:'Study Microsoft Fabric Data Engineering online from anywhere in India. Explore Data Factory, OneLake, lakehouse, warehouse, pipelines and DP-700 learning paths.',
+    answer:'Microsoft Fabric online training brings data engineering concepts and practical analytics workflows to remote learners across India.',
     deliveryCopy:'This page is for learners seeking instructor-led Microsoft Fabric classes online from anywhere in India. Ask the institute about live session times, lab access, prerequisites and current batch availability.'
   },
   'data-engineering-training-in-hyderabad':{
@@ -126,12 +94,10 @@ const infoPages={
 };
 
 const topicClusters={
-  'Microsoft Azure':['Azure Data Factory','Azure Data Lake Storage','Azure Synapse Analytics','Azure Databricks'],
-  'Microsoft Fabric':['Microsoft Fabric Data Factory','Fabric Lakehouse','Fabric Data Warehouse','OneLake','Fabric Data Pipelines'],
+  'Azure Data Engineering':['Azure Data Factory','Azure Data Lake Storage','Azure Synapse Analytics','Azure Databricks','Azure SQL Database'],
+  'Microsoft Fabric Data Engineering':['Microsoft Fabric Data Factory','Fabric Lakehouse','Fabric Data Warehouse','OneLake','Fabric Data Pipelines'],
   'Big Data Engineering':['Apache Spark','PySpark','Databricks','Delta Lake'],
-  'Core Data Engineering':['SQL','Python for Data Engineering','Data Modelling','Data Pipelines','Git and GitHub'],
-  'Analytics and Business Intelligence':['Power BI','DAX','Power Query','Semantic Models','Fabric Analytics'],
-  'AI and Modern Data Engineering':['Azure AI Services','Azure OpenAI','Generative AI','Enterprise RAG Applications']
+  'Core Data Engineering':['SQL','Python for Data Engineering','Data Modelling','Data Pipelines','Git and GitHub']
 };
 
 export function optimizeInfoPage(html,slug,brand,escapeHtml){
@@ -144,7 +110,7 @@ export function optimizeInfoPage(html,slug,brand,escapeHtml){
     .replace(/<meta property="og:title" content="[^"]*">/,`<meta property="og:title" content="${escapeHtml(fullTitle)}">`)
     .replace(/<meta property="og:description" content="[^"]*">/,`<meta property="og:description" content="${escapeHtml(description)}">`);
   const online=slug.endsWith('-online');
-  const infoPairs={'azure-training-in-hyderabad':'azure-training-online','azure-training-online':'azure-training-in-hyderabad','microsoft-fabric-training-in-hyderabad':'microsoft-fabric-training-online','microsoft-fabric-training-online':'microsoft-fabric-training-in-hyderabad','data-engineering-training-in-hyderabad':'data-engineering-training-online','data-engineering-training-online':'data-engineering-training-in-hyderabad'};
+  const infoPairs={'microsoft-fabric-training-in-hyderabad':'microsoft-fabric-training-online','microsoft-fabric-training-online':'microsoft-fabric-training-in-hyderabad','data-engineering-training-in-hyderabad':'data-engineering-training-online','data-engineering-training-online':'data-engineering-training-in-hyderabad'};
   const paired=infoPairs[slug];
   const switchLink=paired?`<div class="delivery-switch"><span>${online?'Want classroom learning in Hyderabad?':'Prefer remote learning from India?'}</span><a href="/${paired}/">${online?'View Hyderabad training':'View online training'} →</a></div>`:'';
   const qa=[
