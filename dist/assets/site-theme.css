@@ -309,3 +309,15 @@ body {
     padding-bottom: 48px;
   }
 }
+
+/* Floating WhatsApp CTA & Contact Details */
+.wa{position:fixed;bottom:22px;right:22px;width:auto;height:auto;padding:12px 18px;border-radius:999px;background:#25d366;color:#fff;display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:14px;line-height:1;z-index:40;box-shadow:0 8px 24px rgba(17,22,43,.28);transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.wa:hover{color:#fff;background:#1ebe5d;transform:translateY(-2px);box-shadow:0 12px 28px rgba(17,22,43,.34)}
+.wa svg{flex:0 0 auto}
+.footer-bottom a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.contact-details-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+.contact-details-grid article{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:0 6px 20px rgba(17,26,55,.04)}
+.contact-details-grid h3{margin:8px 0 10px;font-size:19px;letter-spacing:-.02em}
+.contact-details-grid h3 a:hover{color:var(--purple)}
+.contact-details-grid p{color:var(--muted);font-size:14px;line-height:1.6;margin:0 0 12px}
+@media(max-width:792px){.contact-details-grid{grid-template-columns:1fr}.wa{bottom:74px;right:14px;padding:11px 15px;font-size:13px}}

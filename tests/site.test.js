@@ -237,6 +237,20 @@ test('Google Search Console verification tag is included in representative page 
   }
 });
 
+test('verified contact details, WhatsApp button and address are rendered', () => {
+  for (const route of ['/', '/contact/']) {
+    const html = read(route);
+    assert.ok(html.includes('support@skillkoder.in'), `${route} missing email`);
+    assert.ok(html.includes('+91 9951599922'), `${route} missing phone`);
+    assert.ok(html.includes('wa.me/919951599922'), `${route} missing WhatsApp link`);
+    assert.ok(html.includes('Amberpet'), `${route} missing Amberpet address`);
+    assert.ok(html.includes('500013'), `${route} missing postal code`);
+    assert.doesNotMatch(html, /Contact details coming soon/);
+  }
+  const contact = read('/contact/');
+  assert.ok(contact.includes('contact-details-grid'), '/contact/ missing direct contact cards');
+});
+
 test('all 4 Data Engineering categories and 14 articles appear in the site', () => {
   const html = read('/all-courses/');
   assert.deepEqual(Object.keys(categories), [

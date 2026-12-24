@@ -35,6 +35,9 @@ jobs:
         run: npm run build
         env:
           BASE_URL: https://fabric.skillkoder.in
+          WHATSAPP_NUMBER: "919951599922"
+          CONTACT_PHONE: "+91 9951599922"
+          CONTACT_EMAIL: support@skillkoder.in
           FORM_ENDPOINT: https://script.google.com/macros/s/AKfycbwWw5V-G4asjNXQoP33hVYbNUtGvx0f6Mo0MYE5ue30cai2kNbxQ5KMkGi_IbX5eDvI/exec
 
       - name: Test generated site
