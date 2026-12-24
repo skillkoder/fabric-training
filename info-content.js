@@ -194,5 +194,60 @@ export const infoSupplements = {
       'Look beyond base pay: check learning budget, certification support, hybrid schedule, bonus structure and role growth.',
       'Deepening Spark optimization, cloud security, CI/CD and Fabric/Databricks interoperability consistently broadens higher-band opportunities.'
     ]
+  },
+  'data-engineering-training-in-hyderabad': {
+    eyebrow: 'CHOOSE YOUR TRACK',
+    title: 'Compare Data Engineering learning tracks in Hyderabad',
+    table: {
+      headers: ['Your background', 'Recommended starting track', 'Next specialization'],
+      rows: [
+        ['Complete beginner / fresher', 'SQL + Python for Data Engineering', 'Data Pipelines → Azure Data Engineering'],
+        ['SQL / ETL / Database developer', 'Azure Data Factory + Data Modelling', 'Azure Databricks / PySpark → Fabric DE'],
+        ['Python / Software engineer', 'Apache Spark + PySpark + Delta Lake', 'Azure Databricks & Lakehouse Architecture'],
+        ['BI / Power BI analyst', 'SQL + Data Warehousing + Fabric Fundamentals', 'Microsoft Fabric Data Engineering & DP-700']
+      ]
+    }
+  },
+  'data-engineering-training-online': {
+    eyebrow: 'REMOTE LEARNING PATH',
+    title: 'Live online Data Engineering roadmap across India',
+    table: {
+      headers: ['Stage', 'Core courses included', 'Practical output'],
+      rows: [
+        ['Foundations', 'SQL, Advanced SQL, Python, Git, Linux', 'Clean GitHub repo with tested SQL & API scripts'],
+        ['Pipelines & Modeling', 'Data Modelling, Data Warehousing, ETL/ELT, Data Pipelines', 'Star schema + incremental watermark blueprint'],
+        ['Big Data & Lakehouse', 'Apache Spark, PySpark, Databricks, Delta Lake, Medallion', 'Deduplicated Bronze/Silver/Gold Delta pipeline'],
+        ['Cloud & Fabric', 'Azure Data Engineering, ADF, ADLS, Microsoft Fabric, DP-700', 'End-to-end cloud & Fabric portfolio project']
+      ]
+    }
+  },
+  'microsoft-fabric-training-in-hyderabad': {
+    eyebrow: 'FABRIC COURSE MATRIX',
+    title: 'Which Microsoft Fabric course should you pick?',
+    table: {
+      headers: ['Course', 'Best for', 'Key tools covered'],
+      rows: [
+        ['Microsoft Fabric Fundamentals', 'First-time Fabric learners', 'Workspaces, capacities, OneLake, workload map'],
+        ['Microsoft Fabric Data Engineering', 'Full engineering track', 'Lakehouse, PySpark, Delta MERGE, Git, monitoring'],
+        ['Microsoft Fabric Data Factory', 'Low-code ingestion & ETL', 'Copy Activity, Dataflows Gen2, gateways, loops'],
+        ['Fabric Lakehouse & OneLake', 'Storage & medallion architects', 'Files/Tables, shortcuts, V-Order, SQL endpoint'],
+        ['Fabric Data Warehouse', 'SQL-first warehouse teams', 'T-SQL, COPY INTO, SCD2, RLS & cross-DB views'],
+        ['Real-Time Intelligence', 'Streaming & KQL engineers', 'Eventstream, Eventhouse, KQL, Activator alerts'],
+        ['DP-700 Certification Prep', 'Exam-ready candidates', 'All 3 official domains + mock scenarios']
+      ]
+    }
+  },
+  'microsoft-fabric-training-online': {
+    eyebrow: 'FABRIC ONLINE TRACKS',
+    title: 'Live online Microsoft Fabric engineering paths (IST)',
+    table: {
+      headers: ['Learning goal', 'Recommended sequence', 'Outcome'],
+      rows: [
+        ['New to Fabric', 'Fundamentals → Lakehouse → Data Factory', 'Navigate OneLake & build first ingestion workflow'],
+        ['Fabric Data Engineer role', 'Fabric DE → Fabric Data Pipelines → Warehouse', 'End-to-end medallion project with Git & monitoring'],
+        ['Streaming / IoT focus', 'Fabric DE → Real-Time Intelligence (KQL)', 'Eventstream → Eventhouse + Activator monitoring'],
+        ['DP-700 certification', 'Fabric DE → Real-Time Intelligence → DP-700 Prep', 'Hands-on mastery mapped to Microsoft Learn domains']
+      ]
+    }
   }
 };

@@ -161,11 +161,13 @@ test('all sitemap pages have unique metadata, one H1, and target base URL', () =
 
 test('course syllabi are expanded and relevant to Data Engineering', () => {
   for (const [route, term] of [
-    ['/azure-data-factory-training-in-hyderabad/', 'Linked services and datasets'],
+    ['/azure-data-factory-training-in-hyderabad/', 'Linked services vs datasets'],
     ['/dp-700-training-in-hyderabad/', 'OneLake'],
     ['/pyspark-training-in-hyderabad/', 'DataFrame'],
-    ['/sql-training-in-hyderabad/', 'SQL and relational data foundations'],
-    ['/azure-synapse-analytics-training-in-hyderabad/', 'Data engineering foundations and Azure architecture']
+    ['/sql-training-in-hyderabad/', 'Relational databases'],
+    ['/azure-synapse-analytics-training-in-hyderabad/', 'Serverless SQL'],
+    ['/linux-fundamentals-training-in-hyderabad/', 'grep'],
+    ['/git-github-training-in-hyderabad/', 'gitignore']
   ]) {
     const html = read(route);
     assert.equal((html.match(/<details open><summary><b>MODULE /g) || []).length, 8, `${route} should have eight expanded modules`);
@@ -310,6 +312,46 @@ test('all 14 blog guides and all 7 category pages have substantial content and F
     assert.ok(words >= 320, `${route} expected >=320 words, got ${words}`);
     assert.match(html, /TOPIC GUIDE/, `${route} missing topic guide section`);
     assert.match(html, /RELATED COURSES/, `${route} missing related courses section`);
+  }
+});
+
+test('all 32 courses have unique syllabi, capstones, overviews and strong SEO on all 64 pages + 5 hubs', () => {
+  const syllabi = new Set(), descs = new Set(), projects = new Set();
+  for (const [cat, names] of Object.entries(categories)) {
+    for (const name of names) {
+      const hyd = read(`/${localSlugs[name]}/`);
+      const onl = read(`/${onlineSlugs[name]}/`);
+      const hydDesc = hyd.match(/<meta name="description" content="(.*?)"/)?.[1] || '';
+      const onlDesc = onl.match(/<meta name="description" content="(.*?)"/)?.[1] || '';
+      assert.ok(hydDesc.length >= 120 && hydDesc.length <= 160, `${name} Hyd desc length=${hydDesc.length}`);
+      assert.ok(onlDesc.length >= 120 && onlDesc.length <= 160, `${name} Online desc length=${onlDesc.length}`);
+      assert.ok(!descs.has(hydDesc), `Duplicate Hyd desc: ${name}`);
+      assert.ok(!descs.has(onlDesc), `Duplicate Online desc: ${name}`);
+      descs.add(hydDesc);
+      descs.add(onlDesc);
+      assert.doesNotMatch(hyd, /This instructor-led course connects core concepts with the way teams design/, `${name} still has generic overview`);
+      assert.doesNotMatch(hyd, /Work through a representative pipeline: connect a source, validate incoming data/, `${name} still has generic project`);
+      const modTitles = [...hyd.matchAll(/<b>MODULE \d+<\/b><span>(.*?)<\/span>/g)].map(([, t]) => t).join('|');
+      assert.ok(modTitles.length > 0, `${name} missing module titles`);
+      assert.ok(!syllabi.has(modTitles), `Duplicate syllabus found for ${name}`);
+      syllabi.add(modTitles);
+      const projHeading = hyd.match(/id="project">[\s\S]*?<h2>(.*?)<\/h2>/)?.[1] || '';
+      if (name !== 'Azure Data Engineering') {
+        assert.ok(projHeading && !projects.has(projHeading), `Duplicate or missing capstone heading for ${name}: ${projHeading}`);
+        projects.add(projHeading);
+      }
+      assert.match(hyd, /FAQPage/);
+      assert.match(onl, /FAQPage/);
+      assert.match(hyd, /"@type":"Course"/);
+      assert.match(onl, /"@type":"Course"/);
+    }
+  }
+  assert.equal(syllabi.size, 32, 'Expected 32 unique course syllabi');
+  for (const hub of ['/all-courses/', '/data-engineering-training-in-hyderabad/', '/data-engineering-training-online/', '/microsoft-fabric-training-in-hyderabad/', '/microsoft-fabric-training-online/']) {
+    const html = read(hub);
+    const desc = html.match(/<meta name="description" content="(.*?)"/)?.[1] || '';
+    assert.ok(desc.length >= 120 && desc.length <= 160, `${hub} desc length=${desc.length}`);
+    assert.ok(html.includes('<table'), `${hub} missing comparison/picker table`);
   }
 });
 
