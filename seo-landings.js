@@ -129,7 +129,7 @@ export function optimizeCoursePage(html, course, brand, escapeHtml, allCourses, 
 
   html = html
     .replace('<b>Live online; ask about Hyderabad classroom batches</b>', `<b>${escapeHtml(formatText)}</b>`)
-    .replace(/<div class="syllabus">[\s\S]*?(?=<\/section><section class="content-block" id="project")/, renderSyllabus(course, escapeHtml));
+    .replace(/<div class="syllabus">[\s\S]*?(?=<\/section><section class="content-block[^"]*" id="project")/, renderSyllabus(course, escapeHtml));
 
   const questions = [
     [`What is ${course.name} training?`, answer],

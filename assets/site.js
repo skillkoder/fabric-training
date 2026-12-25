@@ -8,6 +8,27 @@ document.addEventListener('keydown',event=>{if(event.key==='Escape'){const activ
 const search=document.querySelector('#blog-search');
 document.querySelectorAll('[data-open-demo]').forEach(button=>button.addEventListener('click',()=>document.querySelector('.free-demo-dialog')?.showModal()));
 document.querySelectorAll('.free-demo-dialog').forEach(dialog=>{dialog.querySelectorAll('[data-close-demo],[data-close-resource]').forEach(button=>button.addEventListener('click',()=>dialog.close()));dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});});
+const autoDialog=document.querySelector('[data-auto-open-delay]');
+if(autoDialog&&typeof setTimeout==='function'){
+  const popupKey=`sk_enquiry_popup_${location.pathname}`;
+  let seen=false;
+  try{seen=sessionStorage.getItem(popupKey)==='1';}catch{}
+  const markSeen=()=>{try{sessionStorage.setItem(popupKey,'1');}catch{}};
+  autoDialog.addEventListener('close',markSeen);
+  autoDialog.querySelector('form')?.addEventListener('submit',markSeen);
+  if(!seen){
+    const delay=Number(autoDialog.getAttribute('data-auto-open-delay'))||5000;
+    setTimeout(()=>{
+      try{
+        const active=document.activeElement;
+        const typing=active&&['INPUT','SELECT','TEXTAREA'].includes(active.tagName)&&active.closest?.('form');
+        if(typing||document.querySelector('dialog[open]')||autoDialog.open)return;
+        markSeen();
+        autoDialog.showModal?.();
+      }catch{}
+    },delay);
+  }
+}
 document.querySelectorAll('[data-open-resource]').forEach(button=>button.addEventListener('click',()=>{
   const dialog=document.querySelector('.resource-dialog');
   if(!dialog)return;

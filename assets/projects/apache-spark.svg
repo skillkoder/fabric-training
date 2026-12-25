@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 436" width="1200" height="436" role="img" aria-label="Performance-Benchmarked Distributed Spark Pipeline architecture and workflow diagram">
+  <defs>
+    <linearGradient id="bg-apache-spark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151230"/>
+      <stop offset="100%" stop-color="#2e276e"/>
+    </linearGradient>
+    <radialGradient id="glow1-apache-spark" cx="85%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2-apache-spark" cx="12%" cy="85%" r="36%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-apache-spark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="436" rx="18" fill="url(#bg-apache-spark)"/>
+  <rect width="1200" height="436" rx="18" fill="url(#glow1-apache-spark)"/>
+  <rect width="1200" height="436" rx="18" fill="url(#glow2-apache-spark)"/>
+  <rect width="1200" height="436" rx="18" fill="url(#grid-apache-spark)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="434.5" rx="17.25" fill="none" stroke="#453c8c" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <rect x="48" y="24" width="114" height="22" rx="11" fill="#fb7185" fill-opacity="0.16" stroke="#fb7185" stroke-opacity="0.45"/>
+  <text x="105" y="39" text-anchor="middle" fill="#fb7185" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">BIG DATA</text>
+  <text x="176" y="39" fill="#9fb2cc" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8">PROJECT ARCHITECTURE &amp; WORKFLOW</text>
+  <text x="1152" y="39" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">SKILLKODER</text>
+
+  <text x="48" y="74" fill="#f8fafc" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="24" font-weight="700" letter-spacing="-0.4">Performance-Benchmarked Distributed Spark Pipeline</text>
+  
+      <g transform="translate(48, 128)">
+        <rect width="248" height="176" rx="14" fill="#1e1a44" stroke="#453c8c" stroke-width="1.5"/>
+        <rect width="248" height="4" rx="2" fill="#fb7185"/>
+        <rect x="20" y="22" width="44" height="44" rx="11" fill="#151230" stroke="#fb7185" stroke-opacity="0.45" stroke-width="1.2"/>
+        <g transform="translate(42, 44)"><circle cx="-8" cy="0" r="3.5" fill="none" stroke="#fb7185" stroke-width="2"/><circle cx="8" cy="-6" r="3.5" fill="none" stroke="#fb7185" stroke-width="2"/><circle cx="8" cy="6" r="3.5" fill="none" stroke="#fb7185" stroke-width="2"/><path d="M-4.5 -1 L4.5 -5 M-4.5 1 L4.5 5" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/></g>
+        <text x="228" y="38" text-anchor="end" fill="#fb7185" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 01</text>
+        <text x="228" y="56" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9">PLAN</text>
+        <text x="20" y="98" fill="#ffffff" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">DAG &amp; Stages</text>
+        <text x="20" y="132" fill="#b7c6db" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5">Logical → Physical</text>
+      </g>
+      <g transform="translate(300, 216)">
+        <line x1="0" y1="0" x2="24" y2="0" stroke="#fb7185" stroke-width="2.5" stroke-linecap="round"/>
+        <polygon points="22,-6 32,0 22,6" fill="#fb7185"/>
+      </g>
+      <g transform="translate(332, 128)">
+        <rect width="248" height="176" rx="14" fill="#1e1a44" stroke="#453c8c" stroke-width="1.5"/>
+        <rect width="248" height="4" rx="2" fill="#a78bfa"/>
+        <rect x="20" y="22" width="44" height="44" rx="11" fill="#151230" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1.2"/>
+        <g transform="translate(42, 44)"><polygon points="2,-12 -8,2 0,2 -2,12 8,-2 0,-2" fill="#a78bfa" opacity="0.9"/></g>
+        <text x="228" y="38" text-anchor="end" fill="#a78bfa" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 02</text>
+        <text x="228" y="56" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9">PROCESS</text>
+        <text x="20" y="98" fill="#ffffff" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">DataFrames</text>
+        <text x="20" y="132" fill="#b7c6db" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5">Joins &amp; windows</text>
+      </g>
+      <g transform="translate(584, 216)">
+        <line x1="0" y1="0" x2="24" y2="0" stroke="#fb7185" stroke-width="2.5" stroke-linecap="round"/>
+        <polygon points="22,-6 32,0 22,6" fill="#fb7185"/>
+      </g>
+      <g transform="translate(616, 128)">
+        <rect width="248" height="176" rx="14" fill="#1e1a44" stroke="#453c8c" stroke-width="1.5"/>
+        <rect width="248" height="4" rx="2" fill="#fb7185"/>
+        <rect x="20" y="22" width="44" height="44" rx="11" fill="#151230" stroke="#fb7185" stroke-opacity="0.45" stroke-width="1.2"/>
+        <g transform="translate(42, 44)"><polygon points="2,-12 -8,2 0,2 -2,12 8,-2 0,-2" fill="#fb7185" opacity="0.9"/></g>
+        <text x="228" y="38" text-anchor="end" fill="#fb7185" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 03</text>
+        <text x="228" y="56" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9">TUNE</text>
+        <text x="20" y="98" fill="#ffffff" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">Spark UI</text>
+        <text x="20" y="132" fill="#b7c6db" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5">Fix skew &amp; shuffle</text>
+      </g>
+      <g transform="translate(868, 216)">
+        <line x1="0" y1="0" x2="24" y2="0" stroke="#fb7185" stroke-width="2.5" stroke-linecap="round"/>
+        <polygon points="22,-6 32,0 22,6" fill="#fb7185"/>
+      </g>
+      <g transform="translate(900, 128)">
+        <rect width="248" height="176" rx="14" fill="#1e1a44" stroke="#453c8c" stroke-width="1.5"/>
+        <rect width="248" height="4" rx="2" fill="#a78bfa"/>
+        <rect x="20" y="22" width="44" height="44" rx="11" fill="#151230" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1.2"/>
+        <g transform="translate(42, 44)"><path d="M-10 10 v-7 M-3 10 v-12 M4 10 v-9 M11 10 v-17" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round"/><path d="M-12 10 h26" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/></g>
+        <text x="228" y="38" text-anchor="end" fill="#a78bfa" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 04</text>
+        <text x="228" y="56" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9">WRITE</text>
+        <text x="20" y="98" fill="#ffffff" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">Optimized Out</text>
+        <text x="20" y="132" fill="#b7c6db" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5">Right-sized files</text>
+      </g>
+
+  <path d="M 1024 308 L 1024 336 Q 1024 348 1012 348 L 184 348 Q 172 348 172 336 L 172 314" fill="none" stroke="#a78bfa" stroke-opacity="0.65" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <polygon points="167,316 172,306 177,316" fill="#a78bfa"/>
+  <rect x="460" y="336" width="280" height="24" rx="12" fill="#151230" stroke="#a78bfa" stroke-opacity="0.45"/>
+  <text x="600" y="352" text-anchor="middle" fill="#a78bfa" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">MONITOR · VALIDATE · SAFE REPLAY</text>
+
+  <g transform="translate(48, 382)"><rect width="110" height="28" rx="14" fill="#2b2460" stroke="#453c8c" stroke-width="1"/><text x="55" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Apache Spark</text></g><g transform="translate(166, 382)"><rect width="89" height="28" rx="14" fill="#2b2460" stroke="#453c8c" stroke-width="1"/><text x="44.5" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Spark SQL</text></g><g transform="translate(263, 382)"><rect width="154" height="28" rx="14" fill="#2b2460" stroke="#453c8c" stroke-width="1"/><text x="77" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Catalyst Optimizer</text></g><g transform="translate(425, 382)"><rect width="82" height="28" rx="14" fill="#2b2460" stroke="#453c8c" stroke-width="1"/><text x="41" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Tungsten</text></g><g transform="translate(515, 382)"><rect width="82" height="28" rx="14" fill="#2b2460" stroke="#453c8c" stroke-width="1"/><text x="41" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Spark UI</text></g><g transform="translate(605, 382)"><rect width="76" height="28" rx="14" fill="#2b2460" stroke="#453c8c" stroke-width="1"/><text x="38" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">AQE</text></g>
+  <text x="1152" y="401" text-anchor="end" fill="#9fb2cc" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11">Apache Spark</text>
+</svg>

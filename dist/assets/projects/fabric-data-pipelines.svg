@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 436" width="1200" height="436" role="img" aria-label="End-to-End Orchestrated Fabric Pipeline DAG architecture and workflow diagram">
+  <defs>
+    <linearGradient id="bg-fabric-data-pipelines" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1e29"/>
+      <stop offset="100%" stop-color="#0f4c5c"/>
+    </linearGradient>
+    <radialGradient id="glow1-fabric-data-pipelines" cx="85%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2-fabric-data-pipelines" cx="12%" cy="85%" r="36%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-fabric-data-pipelines" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="436" rx="18" fill="url(#bg-fabric-data-pipelines)"/>
+  <rect width="1200" height="436" rx="18" fill="url(#glow1-fabric-data-pipelines)"/>
+  <rect width="1200" height="436" rx="18" fill="url(#glow2-fabric-data-pipelines)"/>
+  <rect width="1200" height="436" rx="18" fill="url(#grid-fabric-data-pipelines)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="434.5" rx="17.25" fill="none" stroke="#1f6473" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <rect x="48" y="24" width="114" height="22" rx="11" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-opacity="0.45"/>
+  <text x="105" y="39" text-anchor="middle" fill="#2dd4bf" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">FABRIC DE</text>
+  <text x="176" y="39" fill="#9fb2cc" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8">PROJECT ARCHITECTURE &amp; WORKFLOW</text>
+  <text x="1152" y="39" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">SKILLKODER</text>
+
+  <text x="48" y="74" fill="#f8fafc" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="24" font-weight="700" letter-spacing="-0.4">End-to-End Orchestrated Fabric Pipeline DAG</text>
+  
+      <g transform="translate(48, 128)">
+        <rect width="248" height="176" rx="14" fill="#0f2d3a" stroke="#1f6473" stroke-width="1.5"/>
+        <rect width="248" height="4" rx="2" fill="#2dd4bf"/>
+        <rect x="20" y="22" width="44" height="44" rx="11" fill="#0b1e29" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.2"/>
+        <g transform="translate(42, 44)"><circle cx="-8" cy="0" r="3.5" fill="none" stroke="#2dd4bf" stroke-width="2"/><circle cx="8" cy="-6" r="3.5" fill="none" stroke="#2dd4bf" stroke-width="2"/><circle cx="8" cy="6" r="3.5" fill="none" stroke="#2dd4bf" stroke-width="2"/><path d="M-4.5 -1 L4.5 -5 M-4.5 1 L4.5 5" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round"/></g>
+        <text x="228" y="38" text-anchor="end" fill="#2dd4bf" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 01</text>
+        <text x="228" y="56" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9">PLAN</text>
+        <text x="20" y="98" fill="#ffffff" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">Metadata Loop</text>
+        <text x="20" y="132" fill="#b7c6db" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5">Config &amp; params</text>
+      </g>
+      <g transform="translate(300, 216)">
+        <line x1="0" y1="0" x2="24" y2="0" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round"/>
+        <polygon points="22,-6 32,0 22,6" fill="#2dd4bf"/>
+      </g>
+      <g transform="translate(332, 128)">
+        <rect width="248" height="176" rx="14" fill="#0f2d3a" stroke="#1f6473" stroke-width="1.5"/>
+        <rect width="248" height="4" rx="2" fill="#34d399"/>
+        <rect x="20" y="22" width="44" height="44" rx="11" fill="#0b1e29" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.2"/>
+        <g transform="translate(42, 44)"><circle cx="-8" cy="0" r="3.5" fill="none" stroke="#34d399" stroke-width="2"/><circle cx="8" cy="-6" r="3.5" fill="none" stroke="#34d399" stroke-width="2"/><circle cx="8" cy="6" r="3.5" fill="none" stroke="#34d399" stroke-width="2"/><path d="M-4.5 -1 L4.5 -5 M-4.5 1 L4.5 5" stroke="#34d399" stroke-width="2" stroke-linecap="round"/></g>
+        <text x="228" y="38" text-anchor="end" fill="#34d399" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 02</text>
+        <text x="228" y="56" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9">RUN</text>
+        <text x="20" y="98" fill="#ffffff" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">Copy + Notebook</text>
+        <text x="20" y="132" fill="#b7c6db" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5">Dependency DAG</text>
+      </g>
+      <g transform="translate(584, 216)">
+        <line x1="0" y1="0" x2="24" y2="0" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round"/>
+        <polygon points="22,-6 32,0 22,6" fill="#2dd4bf"/>
+      </g>
+      <g transform="translate(616, 128)">
+        <rect width="248" height="176" rx="14" fill="#0f2d3a" stroke="#1f6473" stroke-width="1.5"/>
+        <rect width="248" height="4" rx="2" fill="#2dd4bf"/>
+        <rect x="20" y="22" width="44" height="44" rx="11" fill="#0b1e29" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.2"/>
+        <g transform="translate(42, 44)"><path d="M0 -12 L10 -8 v8 c0 6 -4.5 10 -10 12 c-5.5 -2 -10 -6 -10 -12 v-8 z" fill="none" stroke="#2dd4bf" stroke-width="2"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <text x="228" y="38" text-anchor="end" fill="#2dd4bf" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 03</text>
+        <text x="228" y="56" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9">VERIFY</text>
+        <text x="20" y="98" fill="#ffffff" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">Quality Gate</text>
+        <text x="20" y="132" fill="#b7c6db" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5">Row-count checks</text>
+      </g>
+      <g transform="translate(868, 216)">
+        <line x1="0" y1="0" x2="24" y2="0" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round"/>
+        <polygon points="22,-6 32,0 22,6" fill="#2dd4bf"/>
+      </g>
+      <g transform="translate(900, 128)">
+        <rect width="248" height="176" rx="14" fill="#0f2d3a" stroke="#1f6473" stroke-width="1.5"/>
+        <rect width="248" height="4" rx="2" fill="#34d399"/>
+        <rect x="20" y="22" width="44" height="44" rx="11" fill="#0b1e29" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.2"/>
+        <g transform="translate(42, 44)"><path d="M-10 10 v-7 M-3 10 v-12 M4 10 v-9 M11 10 v-17" stroke="#34d399" stroke-width="2.6" stroke-linecap="round"/><path d="M-12 10 h26" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/></g>
+        <text x="228" y="38" text-anchor="end" fill="#34d399" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 04</text>
+        <text x="228" y="56" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9">ALERT</text>
+        <text x="20" y="98" fill="#ffffff" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">On-Failure</text>
+        <text x="20" y="132" fill="#b7c6db" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5">Logs &amp; replay</text>
+      </g>
+
+  <path d="M 1024 308 L 1024 336 Q 1024 348 1012 348 L 184 348 Q 172 348 172 336 L 172 314" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <polygon points="167,316 172,306 177,316" fill="#34d399"/>
+  <rect x="460" y="336" width="280" height="24" rx="12" fill="#0b1e29" stroke="#34d399" stroke-opacity="0.45"/>
+  <text x="600" y="352" text-anchor="middle" fill="#34d399" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">MONITOR · VALIDATE · SAFE REPLAY</text>
+
+  <g transform="translate(48, 382)"><rect width="175" height="28" rx="14" fill="#14404d" stroke="#1f6473" stroke-width="1"/><text x="87.5" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Fabric Data Pipelines</text></g><g transform="translate(231, 382)"><rect width="96" height="28" rx="14" fill="#14404d" stroke="#1f6473" stroke-width="1"/><text x="48" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Parameters</text></g><g transform="translate(335, 382)"><rect width="161" height="28" rx="14" fill="#14404d" stroke="#1f6473" stroke-width="1"/><text x="80.5" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Dynamic Expressions</text></g><g transform="translate(504, 382)"><rect width="168" height="28" rx="14" fill="#14404d" stroke="#1f6473" stroke-width="1"/><text x="84" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Lookup/ForEach/Until</text></g><g transform="translate(680, 382)"><rect width="118" height="28" rx="14" fill="#14404d" stroke="#1f6473" stroke-width="1"/><text x="59" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Copy Activity</text></g><g transform="translate(806, 382)"><rect width="146" height="28" rx="14" fill="#14404d" stroke="#1f6473" stroke-width="1"/><text x="73" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Notebook Activity</text></g>
+  <text x="1152" y="401" text-anchor="end" fill="#9fb2cc" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11">Fabric Data Pipelines</text>
+</svg>

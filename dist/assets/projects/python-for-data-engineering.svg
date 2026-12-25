@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 436" width="1200" height="436" role="img" aria-label="API-to-Parquet Automated Python Data Extractor architecture and workflow diagram">
+  <defs>
+    <linearGradient id="bg-python-for-data-engineering" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <radialGradient id="glow1-python-for-data-engineering" cx="85%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2-python-for-data-engineering" cx="12%" cy="85%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-python-for-data-engineering" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="436" rx="18" fill="url(#bg-python-for-data-engineering)"/>
+  <rect width="1200" height="436" rx="18" fill="url(#glow1-python-for-data-engineering)"/>
+  <rect width="1200" height="436" rx="18" fill="url(#glow2-python-for-data-engineering)"/>
+  <rect width="1200" height="436" rx="18" fill="url(#grid-python-for-data-engineering)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="434.5" rx="17.25" fill="none" stroke="#2f4e7d" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <rect x="48" y="24" width="114" height="22" rx="11" fill="#fb923c" fill-opacity="0.16" stroke="#fb923c" stroke-opacity="0.45"/>
+  <text x="105" y="39" text-anchor="middle" fill="#fb923c" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">CORE DE</text>
+  <text x="176" y="39" fill="#9fb2cc" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8">PROJECT ARCHITECTURE &amp; WORKFLOW</text>
+  <text x="1152" y="39" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">SKILLKODER</text>
+
+  <text x="48" y="74" fill="#f8fafc" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="24" font-weight="700" letter-spacing="-0.4">API-to-Parquet Automated Python Data Extractor</text>
+  
+      <g transform="translate(48, 128)">
+        <rect width="248" height="176" rx="14" fill="#162540" stroke="#2f4e7d" stroke-width="1.5"/>
+        <rect width="248" height="4" rx="2" fill="#fb923c"/>
+        <rect x="20" y="22" width="44" height="44" rx="11" fill="#0f172a" stroke="#fb923c" stroke-opacity="0.45" stroke-width="1.2"/>
+        <g transform="translate(42, 44)"><ellipse cx="0" cy="-7" rx="11" ry="4.5" fill="none" stroke="#fb923c" stroke-width="2"/><path d="M-11 -7 v14 c0 2.5 4.9 4.5 11 4.5 s11 -2 11 -4.5 v-14" fill="none" stroke="#fb923c" stroke-width="2"/><path d="M-11 0 c0 2.5 4.9 4.5 11 4.5 s11 -2 11 -4.5" fill="none" stroke="#fb923c" stroke-width="1.6" opacity="0.7"/></g>
+        <text x="228" y="38" text-anchor="end" fill="#fb923c" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 01</text>
+        <text x="228" y="56" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9">EXTRACT</text>
+        <text x="20" y="98" fill="#ffffff" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">REST API</text>
+        <text x="20" y="132" fill="#b7c6db" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5">Paginate &amp; retry</text>
+      </g>
+      <g transform="translate(300, 216)">
+        <line x1="0" y1="0" x2="24" y2="0" stroke="#fb923c" stroke-width="2.5" stroke-linecap="round"/>
+        <polygon points="22,-6 32,0 22,6" fill="#fb923c"/>
+      </g>
+      <g transform="translate(332, 128)">
+        <rect width="248" height="176" rx="14" fill="#162540" stroke="#2f4e7d" stroke-width="1.5"/>
+        <rect width="248" height="4" rx="2" fill="#38bdf8"/>
+        <rect x="20" y="22" width="44" height="44" rx="11" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2"/>
+        <g transform="translate(42, 44)"><polygon points="2,-12 -8,2 0,2 -2,12 8,-2 0,-2" fill="#38bdf8" opacity="0.9"/></g>
+        <text x="228" y="38" text-anchor="end" fill="#38bdf8" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 02</text>
+        <text x="228" y="56" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9">VALIDATE</text>
+        <text x="20" y="98" fill="#ffffff" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">Schema Check</text>
+        <text x="20" y="132" fill="#b7c6db" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5">Log bad payloads</text>
+      </g>
+      <g transform="translate(584, 216)">
+        <line x1="0" y1="0" x2="24" y2="0" stroke="#fb923c" stroke-width="2.5" stroke-linecap="round"/>
+        <polygon points="22,-6 32,0 22,6" fill="#fb923c"/>
+      </g>
+      <g transform="translate(616, 128)">
+        <rect width="248" height="176" rx="14" fill="#162540" stroke="#2f4e7d" stroke-width="1.5"/>
+        <rect width="248" height="4" rx="2" fill="#fb923c"/>
+        <rect x="20" y="22" width="44" height="44" rx="11" fill="#0f172a" stroke="#fb923c" stroke-opacity="0.45" stroke-width="1.2"/>
+        <g transform="translate(42, 44)"><path d="M0 -12 L10 -8 v8 c0 6 -4.5 10 -10 12 c-5.5 -2 -10 -6 -10 -12 v-8 z" fill="none" stroke="#fb923c" stroke-width="2"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <text x="228" y="38" text-anchor="end" fill="#fb923c" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 03</text>
+        <text x="228" y="56" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9">STORE</text>
+        <text x="20" y="98" fill="#ffffff" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">Parquet / SQL</text>
+        <text x="20" y="132" fill="#b7c6db" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5">Parameterized I/O</text>
+      </g>
+      <g transform="translate(868, 216)">
+        <line x1="0" y1="0" x2="24" y2="0" stroke="#fb923c" stroke-width="2.5" stroke-linecap="round"/>
+        <polygon points="22,-6 32,0 22,6" fill="#fb923c"/>
+      </g>
+      <g transform="translate(900, 128)">
+        <rect width="248" height="176" rx="14" fill="#162540" stroke="#2f4e7d" stroke-width="1.5"/>
+        <rect width="248" height="4" rx="2" fill="#38bdf8"/>
+        <rect x="20" y="22" width="44" height="44" rx="11" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2"/>
+        <g transform="translate(42, 44)"><path d="M-10 10 v-7 M-3 10 v-12 M4 10 v-9 M11 10 v-17" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/><path d="M-12 10 h26" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/></g>
+        <text x="228" y="38" text-anchor="end" fill="#38bdf8" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STEP 04</text>
+        <text x="228" y="56" text-anchor="end" fill="#cbd5e1" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9">TEST</text>
+        <text x="20" y="98" fill="#ffffff" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="18" font-weight="700" letter-spacing="-0.2">pytest &amp; Env</text>
+        <text x="20" y="132" fill="#b7c6db" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5">No hardcoded keys</text>
+      </g>
+
+  <path d="M 1024 308 L 1024 336 Q 1024 348 1012 348 L 184 348 Q 172 348 172 336 L 172 314" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <polygon points="167,316 172,306 177,316" fill="#38bdf8"/>
+  <rect x="460" y="336" width="280" height="24" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="600" y="352" text-anchor="middle" fill="#38bdf8" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">MONITOR · VALIDATE · SAFE REPLAY</text>
+
+  <g transform="translate(48, 382)"><rect width="76" height="28" rx="14" fill="#1e3457" stroke="#2f4e7d" stroke-width="1"/><text x="38" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Python</text></g><g transform="translate(132, 382)"><rect width="82" height="28" rx="14" fill="#1e3457" stroke="#2f4e7d" stroke-width="1"/><text x="41" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">requests</text></g><g transform="translate(222, 382)"><rect width="82" height="28" rx="14" fill="#1e3457" stroke="#2f4e7d" stroke-width="1"/><text x="41" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">json/csv</text></g><g transform="translate(312, 382)"><rect width="76" height="28" rx="14" fill="#1e3457" stroke="#2f4e7d" stroke-width="1"/><text x="38" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Parquet</text></g><g transform="translate(396, 382)"><rect width="118" height="28" rx="14" fill="#1e3457" stroke="#2f4e7d" stroke-width="1"/><text x="59" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">Pandas Basics</text></g><g transform="translate(522, 382)"><rect width="132" height="28" rx="14" fill="#1e3457" stroke="#2f4e7d" stroke-width="1"/><text x="66" y="18" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11.5" font-weight="600">SQLAlchemy/ODBC</text></g>
+  <text x="1152" y="401" text-anchor="end" fill="#9fb2cc" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11">Python for Data Engineering</text>
+</svg>
