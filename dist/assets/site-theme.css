@@ -357,3 +357,12 @@ body {
 .article-lead-cta h2{margin:6px 0 8px;font-size:22px}
 .article-lead-cta p{margin:0 0 16px;font-size:14px;color:#4a536d}
 .article-lead-cta .actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* Brand Logo & Footer Badge */
+.brand-logo{display:block;height:48px;width:auto;max-width:none;object-fit:contain}
+.brand-sub{font:700 9.5px/1.2 var(--site-font);letter-spacing:.14em;color:#68708a;padding-left:12px;margin-left:2px;border-left:1px solid var(--line);white-space:nowrap}
+.brand-light .brand-logo-badge{display:inline-flex;align-items:center;background:#fff;padding:7px 14px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.brand-light .brand-logo{height:40px}
+@media(max-width:1024px){.brand-logo{height:44px}.brand-sub{font-size:8.5px;padding-left:10px}}
+@media(max-width:792px){.brand-logo{height:40px}.brand-sub{display:none}}
+@media(max-width:429px){.brand-logo{height:36px}}
