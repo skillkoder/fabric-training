@@ -78,7 +78,7 @@ function layout({title,description,canonical,body,type='website',schema=[],index
   }
   if(body.includes('shared-page-hero')&&body.includes('id="booking"'))body=body.replace(/<section class="form-panel" id="booking">[\s\S]*?<\/section>/,'');
   const absolute=base+canonical;
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><meta name="google-site-verification" content="qSslI_0yOTZRub3mMn8a6Gqo299LIth--Jfs3lBDg1I">${keywords.length?`<meta name="keywords" content="${esc(keywords.join(', '))}">`:""}<link rel="canonical" href="${esc(absolute)}"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><meta name="robots" content="${index?'index,follow,max-image-preview:large':'noindex,follow'}"><meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${esc(absolute)}"><meta property="og:site_name" content="${esc(brand)}"><meta property="og:image" content="${esc(base+'/assets/skillkoder-logo.png')}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(base+'/assets/skillkoder-logo.png')}"><meta name="theme-color" content="#f7f8fb"><script>window.INSTITUTE_CONFIG=${JSON.stringify({formEndpoint:process.env.FORM_ENDPOINT||''})};</script><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/site-theme.css">${schema.map(s=>`<script type="application/ld+json">${JSON.stringify(s).replace(/</g,'\\u003c')}</script>`).join('')}</head><body>${header()}<main>${body}</main>${footer()}</body></html>`;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><meta name="google-site-verification" content="qSslI_0yOTZRub3mMn8a6Gqo299LIth--Jfs3lBDg1I">${keywords.length?`<meta name="keywords" content="${esc(keywords.join(', '))}">`:""}<link rel="canonical" href="${esc(absolute)}"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><meta name="robots" content="${index?'index,follow,max-image-preview:large':'noindex,follow'}"><meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${esc(absolute)}"><meta property="og:site_name" content="${esc(brand)}"><meta property="og:image" content="${esc(base+'/assets/skillkoder-logo.png')}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(base+'/assets/skillkoder-logo.png')}"><meta name="theme-color" content="#f7f8fb"><script>window.INSTITUTE_CONFIG=${JSON.stringify({formEndpoint:process.env.FORM_ENDPOINT||''})};</script><link rel="alternate" type="text/plain" href="${esc(base+'/llms.txt')}" title="LLM-readable site index"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/site-theme.css">${schema.map(s=>`<script type="application/ld+json">${JSON.stringify(s).replace(/</g,'\\u003c')}</script>`).join('')}</head><body>${header()}<main>${body}</main>${footer()}</body></html>`;
 }
 const orgSchema={'@context':'https://schema.org','@type':'EducationalOrganization',name:brand,url:base,logo:`${base}/assets/skillkoder-logo.png`,description:'Data engineering, Azure Data Engineering, Big Data and Microsoft Fabric training in Hyderabad and online.',email:contactEmail,telephone:contactPhone,address:{'@type':'PostalAddress',streetAddress,addressLocality:'Hyderabad',addressRegion:'Telangana',postalCode:'500013',addressCountry:'IN'},contactPoint:{'@type':'ContactPoint',telephone:contactPhone,email:contactEmail,contactType:'admissions',areaServed:'IN',availableLanguage:['en','hi','te']},sameAs:socialLinks.map(([,href])=>href),areaServed:[{'@type':'City',name:'Hyderabad'},{'@type':'Country',name:'India'}]};
 function databricksHeroForm(subject){return `<div class="demo-teaser"><span class="eyebrow">FREE DEMO CLASS</span><h2>Book Your Free Demo Class</h2><p>Leave your details and a career expert will call to answer questions, share fees and batch timings, and help book your demo.</p><button class="button" type="button" data-open-demo>Book My Free Demo <span>→</span></button></div>${freeDemoDialog(subject)}`;}
@@ -295,7 +295,17 @@ await fs.promises.rm(outDir,{recursive:true,force:true});
 await fs.promises.mkdir(outDir,{recursive:true});
 for(const route of new Set(routes)){const html=pageFor(route);const relative=route==='/'?'index.html':path.join(route.replace(/^\/+|\/+$/g,''),'index.html');const target=path.join(outDir,relative);await fs.promises.mkdir(path.dirname(target),{recursive:true});await fs.promises.writeFile(target,html,'utf8')}
 await fs.promises.writeFile(path.join(outDir,'404.html'),notFound(),'utf8');
-await fs.promises.writeFile(path.join(outDir,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /thanks/\nSitemap: ${base}/sitemap.xml\n`,'utf8');
+await fs.promises.writeFile(path.join(outDir,'robots.txt'),[
+  'User-agent: *',
+  'Allow: /',
+  'Disallow: /thanks/',
+  '',
+  '# Allow AI search and answer engine crawlers (see /llms.txt).',
+  ...['OAI-SearchBot','ChatGPT-User','GPTBot','PerplexityBot','Perplexity-User','ClaudeBot','Claude-SearchBot','Claude-User','Google-Extended','Applebot-Extended','CCBot']
+    .flatMap(bot => [`User-agent: ${bot}`, 'Allow: /', 'Disallow: /thanks/', '']),
+  `Sitemap: ${base}/sitemap.xml`,
+  '',
+].join('\n'),'utf8');
 await fs.promises.mkdir(path.join(outDir,'downloads'),{recursive:true});
 await fs.promises.writeFile(path.join(outDir,'downloads','dp-700-study-checklist.txt'),[
   'SkillKoder - Microsoft Fabric DP-700 Exam Prep Checklist',
@@ -422,6 +432,35 @@ await fs.promises.writeFile(path.join(outDir,'azure-data-engineer-syllabus.txt')
 ].join('\n'),'utf8');
 const sitemapRoutes=[...new Set(routes.filter(r=>r!=='/thanks/'&&!legacyAliases[r.replace(/^\/+|\/+$/g,'')]))];
 await fs.promises.writeFile(path.join(outDir,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${sitemapRoutes.map(r=>`<url><loc>${esc(base+r)}</loc></url>`).join('')}</urlset>`,'utf8');
+const llmsLines=[
+  `# ${brand} — Data Engineering & Microsoft Fabric`,
+  '',
+  `> ${brand} offers live, mentor-led training for Azure Data Engineering, Microsoft Fabric, DP-700 preparation, Databricks, PySpark, SQL and Python for learners in Hyderabad and online across India. Site: ${base}/`,
+  '',
+  'Key facts:',
+  '- Operator: SkillKoder (Hyderabad, India). Main academy site: https://skillkoder.com/',
+  `- Contact: +${whatsappNumber} · ${contactEmail} · 2-3-720/2/31/C, New Maruti Nagar, Amberpet, Hyderabad, Telangana 500013, India`,
+  '- Offerings: free weekend Data Engineering workshop, free demo class, DP-700 study checklist, guided lab projects.',
+  '- Fees, duration and upcoming batch schedules are confirmed directly with SkillKoder.',
+  '',
+  '## Key pages',
+  `- [Home](${base}/): Azure Data Engineering and Microsoft Fabric training hub`,
+  `- [All Courses](${base}/all-courses/): Full catalogue of Azure, Fabric, Big Data and core SQL/Python courses`,
+  `- [Free Demo](${base}/free-demo/): Book a free live demo class`,
+  `- [Free Weekend Workshop](${base}/free-workshop/): Reserve a seat for the live weekend workshop`,
+  `- [Free Resources](${base}/free-resources/): DP-700 study checklist and free Data Engineering PDFs`,
+  `- [Technical Blog](${base}/blog/): Guides on Fabric, Azure Data Engineering, SQL, Spark and interviews`,
+  `- [Projects](${base}/projects/): End-to-end pipeline and lakehouse projects`,
+  `- [FAQs](${base}/faq/): Batch, syllabus, labs and career support answers`,
+  '',
+  '## Courses',
+  ...allCourses.map(c=>`- [${c.name} — Hyderabad](${base}/${c.slug}/) · [Online](${base}/${c.onlineSlug}/)`),
+  '',
+  '## Guides & Career Pages',
+  ...sitemapRoutes.filter(r=>r.startsWith('/blog/')||/roadmap|salary|interview|jobs|certifications|learning-path/.test(r)).map(r=>`- [${r.replace(/^\/|\/$/g,'')}](${base}${r})`),
+  '',
+];
+await fs.promises.writeFile(path.join(outDir,'llms.txt'),llmsLines.join('\n'),'utf8');
 generateAllProjectDiagrams(root,allCourses,courseProfiles);
 await fs.promises.cp(path.join(root,'assets'),path.join(outDir,'assets'),{recursive:true,force:true});
 if(fs.existsSync(path.join(root,'assets','favicon.ico')))await fs.promises.copyFile(path.join(root,'assets','favicon.ico'),path.join(outDir,'favicon.ico'));

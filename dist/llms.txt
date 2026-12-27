@@ -1,0 +1,80 @@
+# SkillKoder — Data Engineering & Microsoft Fabric
+
+> SkillKoder offers live, mentor-led training for Azure Data Engineering, Microsoft Fabric, DP-700 preparation, Databricks, PySpark, SQL and Python for learners in Hyderabad and online across India. Site: https://fabric.skillkoder.in/
+
+Key facts:
+- Operator: SkillKoder (Hyderabad, India). Main academy site: https://skillkoder.com/
+- Contact: +919951599922 · support@skillkoder.in · 2-3-720/2/31/C, New Maruti Nagar, Amberpet, Hyderabad, Telangana 500013, India
+- Offerings: free weekend Data Engineering workshop, free demo class, DP-700 study checklist, guided lab projects.
+- Fees, duration and upcoming batch schedules are confirmed directly with SkillKoder.
+
+## Key pages
+- [Home](https://fabric.skillkoder.in/): Azure Data Engineering and Microsoft Fabric training hub
+- [All Courses](https://fabric.skillkoder.in/all-courses/): Full catalogue of Azure, Fabric, Big Data and core SQL/Python courses
+- [Free Demo](https://fabric.skillkoder.in/free-demo/): Book a free live demo class
+- [Free Weekend Workshop](https://fabric.skillkoder.in/free-workshop/): Reserve a seat for the live weekend workshop
+- [Free Resources](https://fabric.skillkoder.in/free-resources/): DP-700 study checklist and free Data Engineering PDFs
+- [Technical Blog](https://fabric.skillkoder.in/blog/): Guides on Fabric, Azure Data Engineering, SQL, Spark and interviews
+- [Projects](https://fabric.skillkoder.in/projects/): End-to-end pipeline and lakehouse projects
+- [FAQs](https://fabric.skillkoder.in/faq/): Batch, syllabus, labs and career support answers
+
+## Courses
+- [Azure Data Engineering — Hyderabad](https://fabric.skillkoder.in/azure-data-engineer-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/azure-data-engineer-training-online/)
+- [Azure Data Factory — Hyderabad](https://fabric.skillkoder.in/azure-data-factory-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/azure-data-factory-training-online/)
+- [Azure Data Lake Storage — Hyderabad](https://fabric.skillkoder.in/azure-data-lake-storage-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/azure-data-lake-storage-training-online/)
+- [Azure Synapse Analytics — Hyderabad](https://fabric.skillkoder.in/azure-synapse-analytics-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/azure-synapse-analytics-training-online/)
+- [Azure Databricks — Hyderabad](https://fabric.skillkoder.in/azure-databricks-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/azure-databricks-training-online/)
+- [Azure SQL Database — Hyderabad](https://fabric.skillkoder.in/azure-sql-database-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/azure-sql-database-training-online/)
+- [Microsoft Fabric Fundamentals — Hyderabad](https://fabric.skillkoder.in/microsoft-fabric-fundamentals-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/microsoft-fabric-fundamentals-training-online/)
+- [Microsoft Fabric Data Engineering — Hyderabad](https://fabric.skillkoder.in/microsoft-fabric-data-engineering-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/microsoft-fabric-data-engineering-training-online/)
+- [Microsoft Fabric Data Factory — Hyderabad](https://fabric.skillkoder.in/microsoft-fabric-data-factory-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/microsoft-fabric-data-factory-training-online/)
+- [Fabric Lakehouse — Hyderabad](https://fabric.skillkoder.in/microsoft-fabric-lakehouse-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/microsoft-fabric-lakehouse-training-online/)
+- [Fabric Data Warehouse — Hyderabad](https://fabric.skillkoder.in/microsoft-fabric-data-warehouse-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/microsoft-fabric-data-warehouse-training-online/)
+- [OneLake — Hyderabad](https://fabric.skillkoder.in/onelake-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/onelake-training-online/)
+- [Fabric Data Pipelines — Hyderabad](https://fabric.skillkoder.in/fabric-data-pipelines-in-hyderabad/) · [Online](https://fabric.skillkoder.in/fabric-data-pipelines-online/)
+- [Real-Time Intelligence — Hyderabad](https://fabric.skillkoder.in/fabric-real-time-intelligence-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/fabric-real-time-intelligence-training-online/)
+- [DP-700 Certification Preparation — Hyderabad](https://fabric.skillkoder.in/dp-700-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/dp-700-training-online/)
+- [Apache Spark — Hyderabad](https://fabric.skillkoder.in/apache-spark-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/apache-spark-training-online/)
+- [PySpark — Hyderabad](https://fabric.skillkoder.in/pyspark-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/pyspark-training-online/)
+- [Databricks — Hyderabad](https://fabric.skillkoder.in/databricks-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/databricks-training-online/)
+- [Delta Lake — Hyderabad](https://fabric.skillkoder.in/delta-lake-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/delta-lake-training-online/)
+- [Medallion Architecture — Hyderabad](https://fabric.skillkoder.in/medallion-architecture-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/medallion-architecture-training-online/)
+- [Lakehouse Architecture — Hyderabad](https://fabric.skillkoder.in/lakehouse-architecture-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/lakehouse-architecture-training-online/)
+- [ETL and ELT — Hyderabad](https://fabric.skillkoder.in/etl-elt-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/etl-elt-training-online/)
+- [Distributed Data Processing — Hyderabad](https://fabric.skillkoder.in/distributed-data-processing-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/distributed-data-processing-training-online/)
+- [SQL — Hyderabad](https://fabric.skillkoder.in/sql-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/sql-training-online/)
+- [Advanced SQL — Hyderabad](https://fabric.skillkoder.in/advanced-sql-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/advanced-sql-training-online/)
+- [Python for Data Engineering — Hyderabad](https://fabric.skillkoder.in/python-for-data-engineering-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/python-for-data-engineering-training-online/)
+- [Data Warehousing — Hyderabad](https://fabric.skillkoder.in/data-warehousing-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/data-warehousing-training-online/)
+- [Data Modelling — Hyderabad](https://fabric.skillkoder.in/data-modelling-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/data-modelling-training-online/)
+- [Data Pipelines — Hyderabad](https://fabric.skillkoder.in/data-pipelines-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/data-pipelines-training-online/)
+- [Git and GitHub — Hyderabad](https://fabric.skillkoder.in/git-github-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/git-github-training-online/)
+- [CI/CD — Hyderabad](https://fabric.skillkoder.in/cicd-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/cicd-training-online/)
+- [Linux Fundamentals — Hyderabad](https://fabric.skillkoder.in/linux-fundamentals-training-in-hyderabad/) · [Online](https://fabric.skillkoder.in/linux-fundamentals-training-online/)
+
+## Guides & Career Pages
+- [microsoft-fabric-learning-path](https://fabric.skillkoder.in/microsoft-fabric-learning-path/)
+- [microsoft-fabric-certifications](https://fabric.skillkoder.in/microsoft-fabric-certifications/)
+- [azure-data-engineer-roadmap](https://fabric.skillkoder.in/azure-data-engineer-roadmap/)
+- [microsoft-fabric-roadmap](https://fabric.skillkoder.in/microsoft-fabric-roadmap/)
+- [azure-data-engineer-salary](https://fabric.skillkoder.in/azure-data-engineer-salary/)
+- [azure-data-engineer-jobs](https://fabric.skillkoder.in/azure-data-engineer-jobs/)
+- [azure-data-engineer-interview-questions](https://fabric.skillkoder.in/azure-data-engineer-interview-questions/)
+- [microsoft-fabric-interview-questions](https://fabric.skillkoder.in/microsoft-fabric-interview-questions/)
+- [data-engineering-interview-questions](https://fabric.skillkoder.in/data-engineering-interview-questions/)
+- [blog](https://fabric.skillkoder.in/blog/)
+- [blog/what-is-microsoft-fabric](https://fabric.skillkoder.in/blog/what-is-microsoft-fabric/)
+- [blog/azure-data-engineer-roadmap](https://fabric.skillkoder.in/blog/azure-data-engineer-roadmap/)
+- [blog/fabric-vs-azure-data-engineering](https://fabric.skillkoder.in/blog/fabric-vs-azure-data-engineering/)
+- [blog/fabric-data-engineering-explained](https://fabric.skillkoder.in/blog/fabric-data-engineering-explained/)
+- [blog/azure-data-factory-guide](https://fabric.skillkoder.in/blog/azure-data-factory-guide/)
+- [blog/fabric-lakehouse-explained](https://fabric.skillkoder.in/blog/fabric-lakehouse-explained/)
+- [blog/dp-700-certification-guide](https://fabric.skillkoder.in/blog/dp-700-certification-guide/)
+- [blog/pyspark-for-beginners](https://fabric.skillkoder.in/blog/pyspark-for-beginners/)
+- [blog/azure-databricks-architecture](https://fabric.skillkoder.in/blog/azure-databricks-architecture/)
+- [blog/data-engineering-projects](https://fabric.skillkoder.in/blog/data-engineering-projects/)
+- [blog/azure-data-engineer-interview-questions](https://fabric.skillkoder.in/blog/azure-data-engineer-interview-questions/)
+- [blog/fabric-interview-questions](https://fabric.skillkoder.in/blog/fabric-interview-questions/)
+- [blog/data-engineer-careers-salary](https://fabric.skillkoder.in/blog/data-engineer-careers-salary/)
+- [blog/etl-vs-elt-explained](https://fabric.skillkoder.in/blog/etl-vs-elt-explained/)
+- [category/certifications](https://fabric.skillkoder.in/category/certifications/)
