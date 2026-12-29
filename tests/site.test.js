@@ -228,6 +228,7 @@ test('forms use the configured public HTTPS Apps Script endpoint and four fields
   vm.runInNewContext(js, context);
   await submitHandler({ preventDefault: () => {} });
   assert.equal(request[1].method, 'POST');
+  assert.equal(JSON.parse(request[1].body).site, 'fabric.skillkoder.in');
   assert.equal(redirect, '/thanks/');
 });
 

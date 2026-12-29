@@ -85,10 +85,12 @@ document.querySelectorAll('.lead-form').forEach(form=>form.addEventListener('sub
       values.mode?`Training mode: ${values.mode}`:''
     ].filter(Boolean).join('\n').slice(0,2000);
     const payload={
+      site:'fabric.skillkoder.in',
       name:values.fullName,
       email:values.email,
       contact:values.mobile,
       course:values.course,
+      mode:values.mode||'',
       message:context||sourceLabel,
       source:sourceLabel,
       page:location.pathname.slice(0,200)
