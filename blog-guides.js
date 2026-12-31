@@ -110,7 +110,7 @@ target = DeltaTable.forName(spark, "silver.orders")
       {
         title: 'Next steps for structured DP-700 preparation',
         paragraphs: [
-          'Combine official Microsoft Learn documentation with guided project practice. Explore our DP-700 Certification Preparation course (/dp-700-training-in-hyderabad/ or /dp-700-training-online/), compare it with the broader Microsoft Fabric Data Engineering path (/microsoft-fabric-data-engineering-training-in-hyderabad/), or join our free weekend live workshop (/free-workshop/) to walk through a real Fabric pipeline and ask exam questions live.'
+          'Combine official Microsoft Learn documentation with guided project practice. Explore our [DP-700 Certification Preparation course](/dp-700-training-in-hyderabad/) (or [online DP-700 batch](/dp-700-training-online/)), compare all workloads on our [Microsoft Fabric training in Hyderabad](/microsoft-fabric-training-in-hyderabad/) hub, or join our [free weekend live workshop](/free-workshop/) to walk through a real Fabric pipeline and ask exam questions live.'
         ]
       }
     ],
@@ -281,7 +281,7 @@ target = DeltaTable.forName(spark, "silver.orders")
         title: 'Which one should you learn first for your career?',
         paragraphs: [
           'If you are new to cloud data engineering, start with portable fundamentals: SQL, Python, data modeling, ETL/ELT concepts, PySpark and Delta Lake. Once those click, learn either Azure Data Factory + Databricks or Microsoft Fabric Data Engineering deeply enough to build one complete end-to-end project.',
-          'Because the underlying patterns transfer cleanly, adding the second platform takes weeks instead of months. Compare our Azure Data Engineering (/azure-data-engineer-training-in-hyderabad/) and Microsoft Fabric Data Engineering (/microsoft-fabric-data-engineering-training-in-hyderabad/) paths, or check our DP-700 study checklist (/free-resources/).'
+          'Because the underlying patterns transfer cleanly, adding the second platform takes weeks instead of months. Compare our [Azure Data Engineering](/azure-data-engineer-training-in-hyderabad/) and [Microsoft Fabric training in Hyderabad](/microsoft-fabric-training-in-hyderabad/) hubs, or check our [DP-700 study checklist](/free-resources/).'
         ]
       }
     ],
@@ -533,7 +533,7 @@ daily_revenue.write.mode("overwrite").partitionBy("order_date").parquet("abfss:/
           'Build a basic ingestion pipeline using Fabric Data Factory or Dataflows Gen2 into a Lakehouse Files folder.',
           'Use a Notebook (PySpark) to clean and promote data from Bronze to Silver and Gold Delta tables.',
           'Query the exact same Gold table from both the SQL analytics endpoint and a downstream analytical model.',
-          'Add Git integration, workspace governance checks and DP-700 exam prep topics (/dp-700-training-in-hyderabad/) once the workflow feels natural.'
+          'Add Git integration, workspace governance checks and DP-700 exam prep topics (/dp-700-training-in-hyderabad/) once the workflow feels natural — or compare every module inside our [Microsoft Fabric training in Hyderabad](/microsoft-fabric-training-in-hyderabad/) program hub.'
         ]
       },
       {
@@ -602,7 +602,7 @@ daily_revenue.write.mode("overwrite").partitionBy("order_date").parquet("abfss:/
         title: 'Building a reviewable Fabric Data Engineering portfolio project',
         paragraphs: [
           'Take one realistic business domain (e-commerce orders, logistics shipments or banking transactions) and implement the full flow: parameterized pipeline ingestion into Bronze, PySpark schema enforcement and Delta MERGE into Silver, star-schema Gold tables, a data-quality check table and a short architecture note describing one failure recovery test.',
-          'Explore our guided Fabric Data Engineering (/microsoft-fabric-data-engineering-training-in-hyderabad/) and Fabric Lakehouse (/microsoft-fabric-lakehouse-training-in-hyderabad/) courses, or reserve a seat at our free weekend live workshop (/free-workshop/).'
+          'Explore our [Microsoft Fabric training in Hyderabad](/microsoft-fabric-training-in-hyderabad/) hub, dive deeper into [Fabric Data Engineering](/microsoft-fabric-data-engineering-training-in-hyderabad/) and [Fabric Lakehouse](/microsoft-fabric-lakehouse-training-in-hyderabad/), or reserve a seat at our [free weekend live workshop](/free-workshop/).'
         ]
       }
     ],
@@ -660,7 +660,7 @@ daily_revenue.write.mode("overwrite").partitionBy("order_date").parquet("abfss:/
         title: 'Lakehouse vs Warehouse: quick decision rule',
         paragraphs: [
           'Choose a **Lakehouse** when you ingest diverse file formats, rely on PySpark notebooks and build medallion pipelines. Choose a **Fabric Data Warehouse** when your team works strictly in T-SQL and needs full relational DDL/DML and multi-table transactions. Many real projects land and clean in a Lakehouse, then expose curated datasets to a Warehouse or Direct Lake semantic model.',
-          'Dive deeper in our Fabric Lakehouse (/microsoft-fabric-lakehouse-training-in-hyderabad/), OneLake (/onelake-training-in-hyderabad/) and Delta Lake (/delta-lake-training-in-hyderabad/) courses.'
+          'Dive deeper in our [Fabric Lakehouse](/microsoft-fabric-lakehouse-training-in-hyderabad/), [OneLake](/onelake-training-in-hyderabad/) and [Delta Lake](/delta-lake-training-in-hyderabad/) courses — all part of our [Microsoft Fabric training in Hyderabad](/microsoft-fabric-training-in-hyderabad/) track.'
         ]
       }
     ],
@@ -899,7 +899,7 @@ WHERE rn = 1;`
       {
         title: 'Where to go next',
         paragraphs: [
-          'Pair interview practice with hands-on builds. Explore our Microsoft Fabric Data Engineering (/microsoft-fabric-data-engineering-training-in-hyderabad/), OneLake (/onelake-training-in-hyderabad/) and DP-700 preparation (/dp-700-training-in-hyderabad/) courses, or attend our free live weekend workshop (/free-workshop/).'
+          'Pair interview practice with hands-on builds. Compare our [Microsoft Fabric training in Hyderabad](/microsoft-fabric-training-in-hyderabad/) hub, [Fabric Data Engineering](/microsoft-fabric-data-engineering-training-in-hyderabad/) and [DP-700 preparation](/dp-700-training-in-hyderabad/) courses, or attend our [free live weekend workshop](/free-workshop/).'
         ]
       }
     ],

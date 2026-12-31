@@ -115,6 +115,9 @@ export const infoSupplements = {
   'microsoft-fabric-roadmap': {
     eyebrow: 'FABRIC LEARNING SEQUENCE',
     title: 'Step-by-step Microsoft Fabric Data Engineering roadmap',
+    paragraphs: [
+      'Use this roadmap to plan your self-study or compare instructor-led options across our Microsoft Fabric training in Hyderabad hub (/microsoft-fabric-training-in-hyderabad/) and live online tracks (/microsoft-fabric-training-online/).'
+    ],
     table: {
       headers: ['Step', 'Topic', 'Practical outcome'],
       rows: [
@@ -130,12 +133,15 @@ export const infoSupplements = {
   'microsoft-fabric-learning-path': {
     eyebrow: 'HOW COURSES CONNECT',
     title: 'Recommended Microsoft Fabric course order',
+    paragraphs: [
+      'This guide maps the logical order for learning Microsoft Fabric skills from scratch. If you want mentor-led classroom or live online batches with guided labs, visit our [Microsoft Fabric training in Hyderabad](/microsoft-fabric-training-in-hyderabad/) program hub (or [Microsoft Fabric online training](/microsoft-fabric-training-online/) for remote IST cohorts).'
+    ],
     bullets: [
-      'Start with Microsoft Fabric Fundamentals if you are brand new to workspaces, capacities and OneLake.',
-      'Add SQL and Python fundamentals first if joins, window functions or DataFrames feel unfamiliar.',
-      'Move into Microsoft Fabric Data Engineering, Fabric Data Factory and Fabric Lakehouse for hands-on pipeline and medallion builds.',
-      'Layer on Fabric Data Warehouse, Real-Time Intelligence and OneLake governance depending on your target project.',
-      'Finish with DP-700 Certification Preparation aligned with the latest Microsoft Learn study guide.'
+      'Start with [Microsoft Fabric Fundamentals](/microsoft-fabric-fundamentals-training-in-hyderabad/) if you are brand new to workspaces, capacities and OneLake.',
+      'Add [SQL](/sql-training-in-hyderabad/) and [Python](/python-for-data-engineering-training-in-hyderabad/) fundamentals first if joins, window functions or DataFrames feel unfamiliar.',
+      'Move into [Microsoft Fabric Data Engineering](/microsoft-fabric-data-engineering-training-in-hyderabad/), [Fabric Data Factory](/microsoft-fabric-data-factory-training-in-hyderabad/) and [Fabric Lakehouse](/microsoft-fabric-lakehouse-training-in-hyderabad/) for hands-on pipeline and medallion builds.',
+      'Layer on [Fabric Data Warehouse](/microsoft-fabric-data-warehouse-training-in-hyderabad/), [Real-Time Intelligence](/fabric-real-time-intelligence-training-in-hyderabad/) and [OneLake](/onelake-training-in-hyderabad/) governance depending on your target project.',
+      'Finish with [DP-700 Certification Preparation](/dp-700-training-in-hyderabad/) aligned with the latest Microsoft Learn study guide.'
     ]
   },
   'azure-data-engineer-interview-questions': {
